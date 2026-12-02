@@ -255,6 +255,47 @@
                 </div>
             </div>
 
+            <!-- RECENT TREND SECTION (7 / 14 / 30 DAYS) -->
+            <div class="glass-card rounded-2xl p-4 sm:p-5 border border-slate-800">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
+                    <div>
+                        <div class="flex items-center space-x-2">
+                            <h2 class="text-base sm:text-lg font-bold text-white">Trendi</h2>
+                            <span id="trendModeBadge" class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-medium border border-slate-700">7 pv liukuva ka</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-0.5">Joukkueiden viimeaikainen pistevauhti 7, 14 ja 30 päivän ajalta (klikkaa joukkuetta suodattaaksesi)</p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2">
+                        <!-- Trend Window Filter -->
+                        <div class="bg-slate-900/90 p-1 rounded-lg border border-slate-800 flex items-center text-[11px] sm:text-xs font-medium">
+                            <button onclick="setTrendDays(7)" id="btn-trend-7"
+                                class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition">7 pv</button>
+                            <button onclick="setTrendDays(14)" id="btn-trend-14"
+                                class="px-2.5 py-1 rounded-md bg-ice-500 text-white shadow-sm font-semibold transition">14 pv</button>
+                            <button onclick="setTrendDays(30)" id="btn-trend-30"
+                                class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition">30 pv</button>
+                        </div>
+
+                        <!-- Trend Metric Mode -->
+                        <div class="bg-slate-900/90 p-1 rounded-lg border border-slate-800 flex items-center text-[11px] sm:text-xs font-medium">
+                            <button onclick="setTrendMode('rolling')" id="btn-trend-mode-rolling"
+                                class="px-2.5 py-1 rounded-md bg-slate-800 text-white shadow-sm font-semibold transition">Vauhti (p/pv)</button>
+                            <button onclick="setTrendMode('cumulative')" id="btn-trend-mode-cumulative"
+                                class="px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition">Jakson pisteet</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Per-Team Trend Summary Cards (7d / 14d / 30d + toggle) -->
+                <div id="trendSummaryGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-2.5 mb-3 sm:mb-4"></div>
+
+                <!-- Trend Chart Canvas -->
+                <div class="relative w-full h-60 sm:h-80">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </div>
+
             <!-- STANDINGS TABLE -->
             <div class="glass-card rounded-2xl p-4 sm:p-5 border border-slate-800">
                 <div class="flex items-center justify-between mb-3">
@@ -800,6 +841,7 @@
             });
 
             if (tab === 'overview' && chartInstance) chartInstance.resize();
+            if (tab === 'overview' && trendChartInstance) trendChartInstance.resize();
             if (tab === 'highlights' && gapChartInstance) gapChartInstance.resize();
             if (typeof window !== 'undefined' && window.history && window.history.replaceState) {
                 window.history.replaceState(null, '', '#' + tab);
@@ -1029,6 +1071,7 @@
         function renderDashboard() {
             renderLegendButtons();
             initChart();
+            renderTrendSection();
             updateDashboardView();
             renderTradeAnalyzer();
             renderPowerRankings();
@@ -1227,6 +1270,238 @@
         function updateChartProjections() {
             showProjections = document.getElementById('toggleProjection').checked;
             updateChart();
+        }
+
+        // =========================================================================
+        // RECENT TREND CHART (7 / 14 / 30 DAYS)
+        // =========================================================================
+        let trendChartInstance = null;
+        let selectedTrendDays = 14;
+        let selectedTrendMode = 'rolling'; // 'rolling' (7-day rolling p/pv) | 'cumulative' (period points from 0)
+        let hiddenTrendTeamIds = new Set();
+
+        function formatPeriodDateLabel(dayNum) {
+            const firstDate = leagueData.highlights && leagueData.highlights.first_date;
+            if (!firstDate) return `Pv ${dayNum}`;
+            const d = new Date(firstDate + 'T12:00:00');
+            d.setDate(d.getDate() + (dayNum - 1));
+            return d.toLocaleDateString('fi-FI', { day: 'numeric', month: 'numeric' });
+        }
+
+        function calcWindowStats(scores, days) {
+            if (!scores.length) return { total: 0, avg: 0, count: 0 };
+            const slice = scores.slice(-Math.min(days, scores.length));
+            const total = slice.reduce((a, b) => a + b, 0);
+            return { total, avg: total / slice.length, count: slice.length };
+        }
+
+        function setTrendDays(days) {
+            selectedTrendDays = days;
+            [7, 14, 30].forEach(d => {
+                const btn = document.getElementById(`btn-trend-${d}`);
+                if (!btn) return;
+                btn.className = d === days
+                    ? 'px-2.5 py-1 rounded-md bg-ice-500 text-white shadow-sm font-semibold transition'
+                    : 'px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition';
+            });
+            renderTrendSection();
+        }
+
+        function setTrendMode(mode) {
+            selectedTrendMode = mode;
+            ['rolling', 'cumulative'].forEach(m => {
+                const btn = document.getElementById(`btn-trend-mode-${m}`);
+                if (!btn) return;
+                btn.className = m === mode
+                    ? 'px-2.5 py-1 rounded-md bg-slate-800 text-white shadow-sm font-semibold transition'
+                    : 'px-2.5 py-1 rounded-md text-slate-400 hover:text-white transition';
+            });
+            const badge = document.getElementById('trendModeBadge');
+            if (badge) {
+                badge.innerText = mode === 'rolling' ? '7 pv liukuva ka' : `Pistekertymä (${selectedTrendDays} pv)`;
+            }
+            renderTrendSection();
+        }
+
+        function toggleTrendTeam(teamId) {
+            if (hiddenTrendTeamIds.has(teamId)) {
+                hiddenTrendTeamIds.delete(teamId);
+            } else {
+                hiddenTrendTeamIds.add(teamId);
+            }
+            renderTrendSection();
+        }
+
+        function renderTrendSection() {
+            const canvas = document.getElementById('trendChart');
+            const summaryGrid = document.getElementById('trendSummaryGrid');
+            if (!canvas || !summaryGrid) return;
+
+            const badge = document.getElementById('trendModeBadge');
+            if (badge) {
+                badge.innerText = selectedTrendMode === 'rolling'
+                    ? '7 pv liukuva ka'
+                    : `Pistekertymä (${selectedTrendDays} pv)`;
+            }
+
+            const teams = Object.values(leagueData.teams || {});
+            if (!teams.length) {
+                summaryGrid.innerHTML = '';
+                return;
+            }
+
+            const teamSeries = teams.map(team => {
+                const completed = getCompletedDailyScores(team);
+                const seasonAvg = completed.length ? (completed.reduce((a, b) => a + b, 0) / completed.length) : 0;
+                const w7 = calcWindowStats(completed, 7);
+                const w14 = calcWindowStats(completed, 14);
+                const w30 = calcWindowStats(completed, 30);
+                const activeStats = selectedTrendDays === 7 ? w7 : (selectedTrendDays === 14 ? w14 : w30);
+                const delta = activeStats.avg - seasonAvg;
+                return { team, completed, seasonAvg, w7, w14, w30, activeStats, delta };
+            });
+
+            // Sort summary cards by active period avg descending
+            const sortedSummary = [...teamSeries].sort((a, b) => b.activeStats.avg - a.activeStats.avg);
+
+            summaryGrid.innerHTML = sortedSummary.map(item => {
+                const { team, w7, w14, w30, activeStats, delta } = item;
+                const isHidden = hiddenTrendTeamIds.has(team.id);
+                const deltaPos = delta >= 0.05;
+                const deltaNeg = delta <= -0.05;
+                const deltaCls = deltaPos ? 'text-emerald-400' : (deltaNeg ? 'text-rose-400' : 'text-slate-400');
+                const deltaArrow = deltaPos ? '▲' : (deltaNeg ? '▼' : '•');
+                const deltaStr = `${deltaArrow} ${delta >= 0 ? '+' : ''}${delta.toFixed(1)}`;
+                const hl = d => selectedTrendDays === d ? 'text-ice-400 font-semibold' : 'text-slate-400';
+
+                return `<button type="button" onclick="toggleTrendTeam(${team.id})"
+                    class="text-left p-2.5 rounded-xl border transition ${isHidden
+                        ? 'bg-slate-900/40 border-slate-800/70 opacity-50'
+                        : 'bg-slate-900/70 border-slate-800 hover:border-slate-700'}">
+                    <div class="flex items-center justify-between gap-1.5 mb-1">
+                        <div class="flex items-center space-x-1.5 min-w-0">
+                            <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color: ${team.color}"></span>
+                            <span class="text-xs font-bold text-white truncate ${isHidden ? 'line-through' : ''}">${esc(team.name)}</span>
+                        </div>
+                        <span class="text-[10px] font-mono font-semibold shrink-0 ${deltaCls}" title="Ero kausikeskiarvoon (p/pv)">${deltaStr}</span>
+                    </div>
+                    <div class="flex items-baseline justify-between gap-1 mb-1">
+                        <span class="text-sm font-extrabold font-mono text-white">${activeStats.avg.toFixed(1)} <span class="text-[10px] font-normal text-slate-400">p/pv</span></span>
+                        <span class="text-[11px] font-mono ${activeStats.total < 0 ? 'text-rose-400' : 'text-emerald-400'} font-semibold">${activeStats.total >= 0 ? '+' : ''}${activeStats.total.toFixed(1)} p</span>
+                    </div>
+                    <div class="flex items-center justify-between text-[10px] font-mono border-t border-slate-800/80 pt-1">
+                        <span class="${hl(7)}">7pv ${w7.avg.toFixed(1)}</span>
+                        <span class="${hl(14)}">14pv ${w14.avg.toFixed(1)}</span>
+                        <span class="${hl(30)}">30pv ${w30.avg.toFixed(1)}</span>
+                    </div>
+                </button>`;
+            }).join('');
+
+            const maxLen = Math.max(...teamSeries.map(ts => ts.completed.length), 0);
+            if (maxLen === 0) return;
+
+            const windowLen = Math.min(selectedTrendDays, maxLen);
+            const startIdx = maxLen - windowLen; // 0-based index into completed scores
+            const labels = [];
+            const dayNums = [];
+            for (let idx = startIdx; idx < maxLen; idx++) {
+                const dayNum = idx + 1;
+                dayNums.push(dayNum);
+                labels.push(formatPeriodDateLabel(dayNum));
+            }
+
+            const datasets = teamSeries.map(({ team, completed }) => {
+                const points = [];
+                const rawDayPts = [];
+                let cumSum = 0;
+
+                for (let idx = startIdx; idx < maxLen; idx++) {
+                    const dayVal = idx < completed.length ? completed[idx] : 0;
+                    rawDayPts.push(dayVal);
+                    if (selectedTrendMode === 'rolling') {
+                        const rStart = Math.max(0, idx - 6);
+                        const slice = completed.slice(rStart, idx + 1);
+                        const avg = slice.length ? (slice.reduce((a, b) => a + b, 0) / slice.length) : 0;
+                        points.push(Number(avg.toFixed(2)));
+                    } else {
+                        cumSum += dayVal;
+                        points.push(Number(cumSum.toFixed(1)));
+                    }
+                }
+
+                return {
+                    label: team.name,
+                    teamId: team.id,
+                    data: points,
+                    rawDayPts,
+                    borderColor: team.color,
+                    backgroundColor: team.color + '20',
+                    borderWidth: 2.5,
+                    pointRadius: windowLen <= 14 ? 3 : 0,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: team.color,
+                    tension: 0.3,
+                    hidden: hiddenTrendTeamIds.has(team.id)
+                };
+            });
+
+            if (trendChartInstance) trendChartInstance.destroy();
+
+            const ctx = canvas.getContext('2d');
+            trendChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: { labels, datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#0f172a',
+                            titleColor: '#f8fafc',
+                            bodyColor: '#cbd5e1',
+                            borderColor: '#334155',
+                            borderWidth: 1,
+                            padding: 12,
+                            itemSort: (a, b) => b.parsed.y - a.parsed.y,
+                            callbacks: {
+                                title: items => {
+                                    if (!items.length) return '';
+                                    const i = items[0].dataIndex;
+                                    return `${labels[i]} (Pv ${dayNums[i]})`;
+                                },
+                                label: context => {
+                                    const val = context.parsed.y;
+                                    const raw = context.dataset.rawDayPts ? context.dataset.rawDayPts[context.dataIndex] : null;
+                                    const rawStr = raw !== null && raw !== undefined ? ` · päivä ${raw >= 0 ? '+' : ''}${raw.toFixed(1)} p` : '';
+                                    if (selectedTrendMode === 'rolling') {
+                                        return ` ${context.dataset.label}: ${val.toFixed(1)} p/pv${rawStr}`;
+                                    }
+                                    return ` ${context.dataset.label}: ${val >= 0 ? '+' : ''}${val.toFixed(1)} p${rawStr}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: { color: '#1e293b' },
+                            ticks: { color: '#94a3b8', font: { size: 11 }, maxTicksLimit: 10 }
+                        },
+                        y: {
+                            grid: { color: '#1e293b' },
+                            ticks: {
+                                color: '#94a3b8',
+                                font: { size: 11 },
+                                callback: v => selectedTrendMode === 'rolling' ? `${v} p/pv` : `${v} p`
+                            }
+                        }
+                    }
+                }
+            });
         }
 
         // =========================================================================
