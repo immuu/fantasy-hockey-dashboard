@@ -1,10 +1,12 @@
 import json
 import os
 import sys
+import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
 HELSINKI_TZ = ZoneInfo("Europe/Helsinki")
+ET_TZ = ZoneInfo("America/New_York")
 import espn_api.hockey.constant as c
 from espn_api.hockey import League
 
@@ -347,11 +349,147 @@ def build_highlights():
 
 highlights = build_highlights()
 
+def fetch_games_status_by_period(periods, season_year):
+    """Fetch exact NHL game statuses (final/live/scheduled) for each ESPN scoringPeriodId."""
+    periods_set = set(periods)
+    if not periods_set:
+        return {}
+    try:
+        sched_url = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/fhl/seasons/{season_year}?view=proTeamSchedules_wl"
+        req = urllib.request.Request(sched_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            sched = json.loads(resp.read().decode("utf-8"))
+    except Exception as e:
+        print(f"NHL-otteluohjelman haku epäonnistui: {e}")
+        return {}
+
+    pro_team_abbrev = {}
+    games_by_period = {p: {} for p in periods_set}
+    et_dates = set()
+
+    for pt in sched.get("settings", {}).get("proTeams", []):
+        pro_team_abbrev[pt.get("id")] = pt.get("abbrev", "")
+        for p_str, glist in pt.get("proGamesByScoringPeriod", {}).items():
+            try:
+                p = int(p_str)
+            except (ValueError, TypeError):
+                continue
+            if p not in periods_set:
+                continue
+            for g in glist:
+                gid = g.get("id")
+                if gid is not None:
+                    games_by_period[p][gid] = g
+                    if g.get("date"):
+                        et_dt = datetime.fromtimestamp(g["date"] / 1000.0, ET_TZ)
+                        et_dates.add(et_dt.strftime("%Y%m%d"))
+
+    # Fetch ESPN public NHL scoreboard for each unique ET game date
+    scoreboard_events = {}
+    for ymd in sorted(et_dates):
+        try:
+            sb_url = f"https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates={ymd}"
+            req = urllib.request.Request(sb_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                sb = json.loads(resp.read().decode("utf-8"))
+            for ev in sb.get("events", []):
+                ev_id = str(ev.get("id", ""))
+                if ev_id:
+                    scoreboard_events[ev_id] = ev
+        except Exception as e:
+            print(f"NHL-tulostaulun haku päivälle {ymd} epäonnistui: {e}")
+
+    now_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+    status_out = {}
+
+    for p in sorted(periods_set):
+        games = sorted(games_by_period.get(p, {}).values(), key=lambda g: g.get("date", 0))
+        date_counts = {}
+        total = final = live = scheduled = 0
+        live_games = []
+        scheduled_games = []
+
+        for g in games:
+            g_ms = g.get("date", 0)
+            if g_ms:
+                et_iso = datetime.fromtimestamp(g_ms / 1000.0, ET_TZ).strftime("%Y-%m-%d")
+                date_counts[et_iso] = date_counts.get(et_iso, 0) + 1
+                start_fi = datetime.fromtimestamp(g_ms / 1000.0, HELSINKI_TZ).strftime("%H:%M")
+            else:
+                start_fi = ""
+
+            ev = scoreboard_events.get(str(g.get("id", "")))
+            if ev:
+                st_type = ev.get("status", {}).get("type", {})
+                state = st_type.get("state", "")
+                st_name = st_type.get("name", "")
+                if "POSTPONED" in st_name or "CANCELED" in st_name:
+                    continue
+                total += 1
+                matchup = ev.get("shortName") or (
+                    f"{pro_team_abbrev.get(g.get('awayProTeamId'), '?')} @ {pro_team_abbrev.get(g.get('homeProTeamId'), '?')}"
+                )
+                if state == "post":
+                    final += 1
+                elif state == "in":
+                    live += 1
+                    comp = (ev.get("competitions") or [{}])[0]
+                    comps = comp.get("competitors", [])
+                    away = next((x for x in comps if x.get("homeAway") == "away"), {})
+                    home = next((x for x in comps if x.get("homeAway") == "home"), {})
+                    a_sc, h_sc = away.get("score"), home.get("score")
+                    score_str = f"{a_sc}–{h_sc}" if a_sc is not None and h_sc is not None else ""
+                    live_games.append({
+                        "matchup": matchup,
+                        "score": score_str,
+                        "detail": st_type.get("shortDetail", "Käynnissä")
+                    })
+                else:
+                    scheduled += 1
+                    scheduled_games.append({
+                        "matchup": matchup,
+                        "start_fi": start_fi
+                    })
+            else:
+                total += 1
+                matchup = f"{pro_team_abbrev.get(g.get('awayProTeamId'), '?')} @ {pro_team_abbrev.get(g.get('homeProTeamId'), '?')}"
+                if g.get("statsOfficial"):
+                    final += 1
+                elif g_ms and now_ms >= g_ms:
+                    live += 1
+                    live_games.append({
+                        "matchup": matchup,
+                        "score": "",
+                        "detail": "Käynnissä"
+                    })
+                else:
+                    scheduled += 1
+                    scheduled_games.append({
+                        "matchup": matchup,
+                        "start_fi": start_fi
+                    })
+
+        nhl_date = max(date_counts, key=date_counts.get) if date_counts else None
+        status_out[p] = {
+            "total": total,
+            "final": final,
+            "live": live,
+            "scheduled": scheduled,
+            "is_final": (live == 0 and scheduled == 0),
+            "nhl_date": nhl_date,
+            "live_games": live_games,
+            "scheduled_games": scheduled_games
+        }
+
+    return status_out
+
+
 def build_recent_days(n=7):
     """Build detailed per-team, per-player breakdown for the last n scoring periods."""
     today = datetime.now(HELSINKI_TZ).date()
     start_p = max(1, last_period - n + 1)
     team_ids = list(daily_points.keys())
+    games_status_map = fetch_games_status_by_period(range(start_p, last_period + 1), YEAR_USED)
     days_out = []
     fa_games_by_name = {}
     fa_raw_by_name = {}
@@ -419,6 +557,7 @@ def build_recent_days(n=7):
             "day": p,
             "date": d_str,
             "has_scores": has_scores,
+            "games_status": games_status_map.get(p),
             "teams": teams_list,
             "fa_top3": fa_top3,
             "fa_bottom3": fa_bottom3

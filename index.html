@@ -118,9 +118,10 @@
         <div id="latestDayTab" class="space-y-4 sm:space-y-6">
             <div class="glass-card rounded-2xl p-4 sm:p-5 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div>
-                    <div class="flex items-center space-x-2">
+                    <div class="flex flex-wrap items-center gap-2">
                         <span class="text-xl sm:text-2xl">📅</span>
                         <h2 class="text-base sm:text-lg font-bold text-white" id="latestDayTitle">Viimeisin pelipäivä</h2>
+                        <span id="latestDayStatusPill" class="hidden"></span>
                     </div>
                     <p class="text-xs text-slate-400 mt-0.5" id="latestDaySubtitle">Ladataan päivän tuloksia...</p>
                 </div>
@@ -133,6 +134,9 @@
                         class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs text-slate-300 hover:text-white hover:border-slate-700 disabled:opacity-40 transition">→</button>
                 </div>
             </div>
+
+            <!-- Ongoing / Non-Final Games Alert -->
+            <div id="latestDayLiveAlert" class="hidden glass-card rounded-2xl p-3.5 sm:p-4 border border-amber-500/50 bg-amber-500/10 text-xs sm:text-sm text-amber-100"></div>
 
             <!-- Daily Fun Summary Banner -->
             <div id="latestDayBanner" class="glass-card rounded-2xl p-3.5 sm:p-4 border border-ice-500/30 bg-ice-500/5 text-xs sm:text-sm text-slate-200"></div>
@@ -507,6 +511,7 @@
             leagueData = {
                 league_name: data.league_name,
                 current_week: data.current_week || 1,
+                last_updated: data.last_updated || '',
                 teams: {},
                 free_agents: data.free_agents || [],
                 recent_activity: data.recent_activity || [],
@@ -854,6 +859,146 @@
             renderLatestDay();
         }
 
+        let liveFallbackPromise = null;
+        let liveFallbackStatus = null;
+
+        function fetchLiveFallbackStatus() {
+            if (liveFallbackPromise) return liveFallbackPromise;
+            liveFallbackPromise = fetch('https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard')
+                .then(r => r.ok ? r.json() : null)
+                .then(sb => {
+                    if (!sb || !Array.isArray(sb.events)) return null;
+                    let total = 0, final = 0, live = 0, scheduled = 0;
+                    const live_games = [], scheduled_games = [];
+                    sb.events.forEach(ev => {
+                        const st = (ev.status && ev.status.type) || {};
+                        const name = st.name || '';
+                        if (name.includes('POSTPONED') || name.includes('CANCELED')) return;
+                        total++;
+                        const matchup = ev.shortName || ev.name || 'NHL';
+                        if (st.state === 'post') {
+                            final++;
+                        } else if (st.state === 'in') {
+                            live++;
+                            const comp = (ev.competitions && ev.competitions[0]) || {};
+                            const comps = comp.competitors || [];
+                            const away = comps.find(x => x.homeAway === 'away') || {};
+                            const home = comps.find(x => x.homeAway === 'home') || {};
+                            const score = (away.score !== undefined && home.score !== undefined) ? `${away.score}–${home.score}` : '';
+                            live_games.push({ matchup, score, detail: st.shortDetail || 'Käynnissä' });
+                        } else {
+                            scheduled++;
+                            let start_fi = '';
+                            if (ev.date) {
+                                try {
+                                    start_fi = new Date(ev.date).toLocaleTimeString('fi-FI', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Helsinki' });
+                                } catch (_) {}
+                            }
+                            scheduled_games.push({ matchup, start_fi });
+                        }
+                    });
+                    // Only flag fallback alert when games are actively in progress right now
+                    if (live > 0) {
+                        liveFallbackStatus = { total, final, live, scheduled, is_final: false, live_games, scheduled_games, is_live_check: true };
+                        renderLatestDay();
+                    }
+                    return liveFallbackStatus;
+                })
+                .catch(() => null);
+            return liveFallbackPromise;
+        }
+
+        function renderDayGamesStatus(dayObj, isLatestDay) {
+            const pillEl = document.getElementById('latestDayStatusPill');
+            const alertEl = document.getElementById('latestDayLiveAlert');
+            if (!pillEl || !alertEl) return null;
+
+            let gs = dayObj.games_status || null;
+            if (!gs && isLatestDay) {
+                if (liveFallbackStatus) {
+                    gs = liveFallbackStatus;
+                } else {
+                    fetchLiveFallbackStatus();
+                }
+            }
+
+            if (!gs) {
+                pillEl.className = 'hidden';
+                pillEl.innerHTML = '';
+                alertEl.classList.add('hidden');
+                alertEl.innerHTML = '';
+                return null;
+            }
+
+            if (!gs.is_final && (gs.live > 0 || gs.scheduled > 0)) {
+                const hasLive = gs.live > 0;
+                const hasSched = gs.scheduled > 0;
+
+                pillEl.className = hasLive
+                    ? 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40'
+                    : 'inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40';
+                pillEl.innerHTML = hasLive
+                    ? `<span class="w-2 h-2 rounded-full bg-rose-400 animate-pulse"></span><span>Kesken (${gs.live} käynnissä)</span>`
+                    : `<span>⏳ Ei lopullinen (${gs.scheduled} pelaamatta)</span>`;
+
+                const headline = hasLive && hasSched
+                    ? 'Otteluita käynnissä ja alkamatta — päivän tulokset eivät ole vielä lopullisia'
+                    : (hasLive
+                        ? 'Otteluita vielä käynnissä — päivän tulokset eivät ole vielä lopullisia'
+                        : 'Otteluita vielä pelaamatta — päivän tulokset eivät ole vielä lopullisia');
+
+                const parts = [`${gs.final}/${gs.total} ottelua päättynyt`];
+                if (hasLive) parts.push(`${gs.live} käynnissä`);
+                if (hasSched) parts.push(`${gs.scheduled} alkamatta`);
+                const snapText = gs.is_live_check
+                    ? 'ESPN live-seuranta'
+                    : (leagueData.last_updated ? `tilanne ${leagueData.last_updated}` : '');
+
+                const liveChips = (gs.live_games || []).map(g =>
+                    `<span class="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg text-[11px] bg-rose-500/15 text-rose-200 border border-rose-500/30 font-medium">
+                        <span class="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse shrink-0"></span>
+                        <span class="font-bold">${esc(g.matchup)}</span>
+                        ${g.score ? `<span class="font-mono text-white">${esc(g.score)}</span>` : ''}
+                        ${g.detail ? `<span class="text-rose-300/80 text-[10px]">(${esc(g.detail)})</span>` : ''}
+                    </span>`
+                ).join('');
+
+                const schedChips = (gs.scheduled_games || []).map(g =>
+                    `<span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] bg-slate-900/70 text-slate-300 border border-slate-700/80">
+                        <span>🕒</span>
+                        <span class="font-semibold">${esc(g.matchup)}</span>
+                        ${g.start_fi ? `<span class="text-slate-400 font-mono text-[10px]">klo ${esc(g.start_fi)}</span>` : ''}
+                    </span>`
+                ).join('');
+
+                alertEl.className = `glass-card rounded-2xl p-3.5 sm:p-4 border ${hasLive ? 'border-rose-500/50 bg-rose-500/10' : 'border-amber-500/50 bg-amber-500/10'} text-xs sm:text-sm`;
+                alertEl.innerHTML = `
+                    <div class="flex items-start gap-2.5">
+                        <span class="mt-0.5 text-base leading-none shrink-0">${hasLive ? '🔴' : '⏳'}</span>
+                        <div class="min-w-0 flex-1 space-y-2">
+                            <div>
+                                <div class="font-bold ${hasLive ? 'text-rose-200' : 'text-amber-200'}">${headline}</div>
+                                <div class="text-xs text-slate-300 mt-0.5">${parts.join(' · ')}${snapText ? ` <span class="text-slate-400">(${esc(snapText)})</span>` : ''}</div>
+                            </div>
+                            ${(liveChips || schedChips) ? `<div class="flex flex-wrap gap-1.5">${liveChips}${schedChips}</div>` : ''}
+                        </div>
+                    </div>`;
+                return gs;
+            }
+
+            // All games for this day are final (or 0 games scheduled)
+            alertEl.classList.add('hidden');
+            alertEl.innerHTML = '';
+            if (gs.total > 0) {
+                pillEl.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
+                pillEl.innerHTML = `<span>✓ Lopulliset (${gs.final}/${gs.total})</span>`;
+            } else {
+                pillEl.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-800 text-slate-400 border border-slate-700';
+                pillEl.innerHTML = '<span>Ei NHL-otteluita</span>';
+            }
+            return gs;
+        }
+
         function initLatestDayTab() {
             const days = leagueData.recent_days || [];
             if (!days.length) return;
@@ -864,9 +1009,16 @@
             }
             selectedRecentDayIdx = defIdx;
             const sel = document.getElementById('recentDaySelect');
-            sel.innerHTML = days.map((d, i) =>
-                `<option value="${i}">Pv ${d.day} (${fdate(d.date)})${d.has_scores ? '' : ' · ei pisteitä'}</option>`
-            ).join('');
+            sel.innerHTML = days.map((d, i) => {
+                const gs = d.games_status;
+                let suffix = '';
+                if (!d.has_scores) {
+                    suffix = (gs && gs.scheduled > 0) ? ' · tulossa' : ' · ei pisteitä';
+                } else if (gs && !gs.is_final) {
+                    suffix = ' · kesken';
+                }
+                return `<option value="${i}">Pv ${d.day} (${fdate(d.date)})${suffix}</option>`;
+            }).join('');
             sel.value = String(defIdx);
             renderLatestDay();
         }
@@ -889,11 +1041,16 @@
             const days = leagueData.recent_days || [];
             if (!days.length) return;
             const dayObj = days[selectedRecentDayIdx] || days[days.length - 1];
+            const isLatestDay = selectedRecentDayIdx === days.length - 1;
+            const gs = renderDayGamesStatus(dayObj, isLatestDay);
+            const isOngoing = Boolean(gs && !gs.is_final && (gs.live > 0 || gs.scheduled > 0));
             document.getElementById('btnPrevDay').disabled = selectedRecentDayIdx <= 0;
             document.getElementById('btnNextDay').disabled = selectedRecentDayIdx >= days.length - 1;
             document.getElementById('latestDayTitle').innerText = `Pelipäivä ${dayObj.day} — ${fdate(dayObj.date)}`;
             document.getElementById('latestDaySubtitle').innerText = dayObj.has_scores
-                ? 'Yksittäisen pelipäivän joukkuepisteet, tähdet, flopit ja täydet kokoonpanot'
+                ? (isOngoing
+                    ? 'Tilannepäivitys kesken olevista otteluista — pisteet päivittyvät vielä'
+                    : 'Yksittäisen pelipäivän joukkuepisteet, tähdet, flopit ja täydet kokoonpanot')
                 : 'Tälle päivälle ei ole vielä kirjautunut pisteitä (valitse edellinen päivä ylhäältä)';
 
             const teams = [...(dayObj.teams || [])].sort((a, b) => b.points - a.points);
@@ -929,10 +1086,10 @@
                 const carrier = wActive[0];
                 const carrierPct = (carrier && winner.points > 0) ? Math.round((carrier.points / winner.points) * 100) : 0;
                 banner.innerHTML = `<div class="flex flex-wrap items-center gap-x-4 gap-y-1">
-                    <span>🏆 Päivän voittaja: ${tn(winner.team)} (${pts(winner.points)} p, ero toiseen +${margin})</span>
+                    <span>${isOngoing ? '⏳ Päivän kärjessä (kesken):' : '🏆 Päivän voittaja:'} ${tn(winner.team)} (${pts(winner.points)} p, ero toiseen +${margin})</span>
                     ${bestPl ? `<span>⭐ Päivän ykköstähti: <strong>${esc(bestPl.player)}</strong> (${tn(bestPl.team)}, ${pts(bestPl.points)})</span>` : ''}
                     ${worstPl && worstPl.points < 0 ? `<span>💀 Päivän miinuskuningas: <strong>${esc(worstPl.player)}</strong> (${tn(worstPl.team)}, ${pts(worstPl.points)})</span>` : ''}
-                    ${carrier && carrierPct > 0 ? `<span class="text-slate-400 text-xs">(${esc(carrier.player)} toi ${carrierPct}% voittajan pisteistä)</span>` : ''}
+                    ${carrier && carrierPct > 0 ? `<span class="text-slate-400 text-xs">(${esc(carrier.player)} toi ${carrierPct}% ${isOngoing ? 'kärkijoukkueen' : 'voittajan'} pisteistä)</span>` : ''}
                 </div>${(() => {
                     const ev = getNewRecordEvents(leagueData.highlights, dayObj.day);
                     return ev.length ? `<div class="mt-2 pt-2 border-t border-ice-500/20 text-xs space-y-0.5 text-amber-200">${ev.join('<br>')}</div>` : '';
@@ -946,7 +1103,7 @@
                 const sortedAct = [...activeList].sort((a, b) => b.points - a.points);
                 const tBest = sortedAct[0];
                 const tWorst = sortedAct[sortedAct.length - 1];
-                const gap = i === 0 ? 'Päivän paras' : `${(t.points - topScore).toFixed(1)} p kärkeen`;
+                const gap = i === 0 ? (isOngoing ? 'Kärjessä (kesken)' : 'Päivän paras') : `${(t.points - topScore).toFixed(1)} p kärkeen`;
                 const badge = i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : '🐌';
                 return `<div class="glass-card rounded-2xl p-4 border ${i === 0 ? 'border-emerald-500/40' : 'border-slate-800'}">
                     <div class="flex items-center justify-between mb-2">
