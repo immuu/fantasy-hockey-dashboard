@@ -1,13 +1,13 @@
 {
   "league_name": "NHL mestarit 2026",
   "current_week": 93,
-  "last_updated": "31.12.2026 klo 06:00",
+  "last_updated": "31.12.2026 klo 06:30",
   "teams": [
     {
       "id": 1,
       "name": "Fridge Raiders",
       "abbrev": "FRI",
-      "points_for": 2667.1,
+      "points_for": 2668.0,
       "wins": 0,
       "losses": 0,
       "ties": 0,
@@ -139,7 +139,7 @@
         2569.1,
         2619.8,
         2658.0,
-        2667.1
+        2668.0
       ],
       "weeklyScores": [
         15.3,
@@ -234,14 +234,14 @@
         8.5,
         50.7,
         38.2,
-        9.1
+        10.0
       ]
     },
     {
       "id": 2,
       "name": "Julmat",
       "abbrev": "JUL",
-      "points_for": 2690.8,
+      "points_for": 2691.0,
       "wins": 0,
       "losses": 0,
       "ties": 0,
@@ -373,7 +373,7 @@
         2603.1,
         2644.4,
         2671.0,
-        2690.8
+        2691.0
       ],
       "weeklyScores": [
         9.9,
@@ -468,14 +468,14 @@
         9.8,
         41.3,
         26.6,
-        19.8
+        20.0
       ]
     },
     {
       "id": 3,
       "name": "Underdogs",
       "abbrev": "UND",
-      "points_for": 2933.1,
+      "points_for": 2932.9,
       "wins": 0,
       "losses": 0,
       "ties": 0,
@@ -607,7 +607,7 @@
         2844.4,
         2864.7,
         2921.1,
-        2933.1
+        2932.9
       ],
       "weeklyScores": [
         26.3,
@@ -702,14 +702,14 @@
         34.0,
         20.3,
         56.4,
-        12.0
+        11.8
       ]
     },
     {
       "id": 4,
       "name": "Moron Losers",
       "abbrev": "MOR",
-      "points_for": 3316.3,
+      "points_for": 3316.9,
       "wins": 0,
       "losses": 0,
       "ties": 0,
@@ -841,7 +841,7 @@
         3191.0,
         3239.0,
         3292.1,
-        3316.3
+        3316.9
       ],
       "weeklyScores": [
         39.7,
@@ -936,7 +936,7 @@
         39.0,
         48.0,
         53.1,
-        24.2
+        24.8
       ]
     }
   ],
@@ -1876,7 +1876,7 @@
       "team": "Moron Losers",
       "day": 93,
       "date": "2026-12-31",
-      "points": 24.2
+      "points": 24.8
     },
     "lead_changes": [
       {
@@ -1994,7 +1994,7 @@
       621.9,
       619.2,
       634.1,
-      649.2
+      648.9
     ],
     "leader_series": [
       "Moron Losers",
@@ -2206,13 +2206,13 @@
       {
         "team": "Moron Losers",
         "positions": {
-          "C": 854.9,
+          "C": 855.5,
           "LW": 786.8,
           "RW": 670.9,
           "D": 830.7,
           "G": 173.0
         },
-        "total": 3316.3
+        "total": 3316.9
       },
       {
         "team": "Underdogs",
@@ -2220,32 +2220,32 @@
           "C": 1064.0,
           "LW": 531.2,
           "RW": 443.5,
-          "D": 749.0,
+          "D": 748.8,
           "G": 145.4
         },
-        "total": 2933.1
+        "total": 2932.9
       },
       {
         "team": "Julmat",
         "positions": {
           "C": 1189.2,
           "LW": 352.7,
-          "RW": 321.0,
+          "RW": 321.2,
           "D": 690.5,
           "G": 137.4
         },
-        "total": 2690.8
+        "total": 2691.0
       },
       {
         "team": "Fridge Raiders",
         "positions": {
           "C": 616.1,
           "LW": 666.5,
-          "RW": 563.1,
+          "RW": 564.0,
           "D": 673.6,
           "G": 147.8
         },
-        "total": 2667.1
+        "total": 2668.0
       }
     ]
   },
@@ -11845,12 +11845,12 @@
           {
             "matchup": "SEA @ VAN",
             "score": "1–2",
-            "detail": "3:39 - 2nd"
+            "detail": "17:05 - 3rd"
           },
           {
             "matchup": "TOR @ LA",
             "score": "2–0",
-            "detail": "End of 1st"
+            "detail": "5:37 - 2nd"
           }
         ],
         "scheduled_games": []
@@ -11858,7 +11858,7 @@
       "teams": [
         {
           "team": "Moron Losers",
-          "points": 24.2,
+          "points": 24.8,
           "roster": [
             {
               "player": "Evan Bouchard",
@@ -12019,7 +12019,7 @@
             {
               "player": "Auston Matthews",
               "pos": "C",
-              "points": 2.9,
+              "points": 3.5,
               "active": true,
               "played": true,
               "stats": [
@@ -12040,13 +12040,13 @@
                 },
                 {
                   "s": "FOW",
-                  "v": 2,
-                  "p": 0.4
+                  "v": 6,
+                  "p": 1.2
                 },
                 {
                   "s": "FOL",
-                  "v": 5,
-                  "p": -1.0
+                  "v": 6,
+                  "p": -1.2
                 }
               ]
             },
@@ -12210,13 +12210,13 @@
                 },
                 {
                   "s": "FOW",
-                  "v": 1,
-                  "p": 0.2
+                  "v": 2,
+                  "p": 0.4
                 },
                 {
                   "s": "FOL",
-                  "v": 5,
-                  "p": -1.0
+                  "v": 6,
+                  "p": -1.2
                 }
               ]
             },
@@ -12264,7 +12264,7 @@
         },
         {
           "team": "Julmat",
-          "points": 19.8,
+          "points": 20.0,
           "roster": [
             {
               "player": "Connor McDavid",
@@ -12417,23 +12417,9 @@
               ]
             },
             {
-              "player": "Kaapo Kakko",
-              "pos": "RW",
-              "points": 0.2,
-              "active": true,
-              "played": true,
-              "stats": [
-                {
-                  "s": "SOG",
-                  "v": 1,
-                  "p": 0.2
-                }
-              ]
-            },
-            {
               "player": "Alex Laferriere",
               "pos": "RW",
-              "points": 0.0,
+              "points": 0.2,
               "active": true,
               "played": true,
               "stats": [
@@ -12444,13 +12430,27 @@
                 },
                 {
                   "s": "FOW",
-                  "v": 3,
-                  "p": 0.6
+                  "v": 5,
+                  "p": 1.0
                 },
                 {
                   "s": "FOL",
-                  "v": 4,
-                  "p": -0.8
+                  "v": 5,
+                  "p": -1.0
+                }
+              ]
+            },
+            {
+              "player": "Kaapo Kakko",
+              "pos": "RW",
+              "points": 0.2,
+              "active": true,
+              "played": true,
+              "stats": [
+                {
+                  "s": "SOG",
+                  "v": 1,
+                  "p": 0.2
                 }
               ]
             },
@@ -12586,7 +12586,7 @@
         },
         {
           "team": "Underdogs",
-          "points": 12.0,
+          "points": 11.8,
           "roster": [
             {
               "player": "Alex Tuch",
@@ -12866,7 +12866,7 @@
             {
               "player": "Brandon Montour",
               "pos": "D",
-              "points": -0.4,
+              "points": -0.6,
               "active": true,
               "played": true,
               "stats": [
@@ -12877,8 +12877,8 @@
                 },
                 {
                   "s": "SOG",
-                  "v": 2,
-                  "p": 0.4
+                  "v": 1,
+                  "p": 0.2
                 },
                 {
                   "s": "HIT",
@@ -12931,7 +12931,7 @@
         },
         {
           "team": "Fridge Raiders",
-          "points": 9.1,
+          "points": 10.0,
           "roster": [
             {
               "player": "Sam Reinhart",
@@ -13026,6 +13026,35 @@
               ]
             },
             {
+              "player": "Adrian Kempe",
+              "pos": "RW",
+              "points": 0.7,
+              "active": true,
+              "played": true,
+              "stats": [
+                {
+                  "s": "HIT",
+                  "v": 1,
+                  "p": 0.2
+                },
+                {
+                  "s": "BLK",
+                  "v": 1,
+                  "p": 0.5
+                },
+                {
+                  "s": "FOW",
+                  "v": 2,
+                  "p": 0.4
+                },
+                {
+                  "s": "FOL",
+                  "v": 2,
+                  "p": -0.4
+                }
+              ]
+            },
+            {
               "player": "Seth Jones",
               "pos": "D",
               "points": 0.5,
@@ -13057,38 +13086,19 @@
             {
               "player": "William Nylander",
               "pos": "RW",
-              "points": 0.1,
+              "points": 0.3,
               "active": true,
               "played": true,
               "stats": [
+                {
+                  "s": "SOG",
+                  "v": 1,
+                  "p": 0.2
+                },
                 {
                   "s": "BLK",
                   "v": 1,
                   "p": 0.5
-                },
-                {
-                  "s": "FOL",
-                  "v": 2,
-                  "p": -0.4
-                }
-              ]
-            },
-            {
-              "player": "Adrian Kempe",
-              "pos": "RW",
-              "points": 0.0,
-              "active": true,
-              "played": true,
-              "stats": [
-                {
-                  "s": "HIT",
-                  "v": 1,
-                  "p": 0.2
-                },
-                {
-                  "s": "FOW",
-                  "v": 1,
-                  "p": 0.2
                 },
                 {
                   "s": "FOL",
@@ -13275,15 +13285,15 @@
           "stats": []
         },
         {
-          "player": "Anton Forsberg",
-          "pos": "G",
+          "player": "Casey Mittelstadt",
+          "pos": "LW",
           "points": -2.2,
           "stats": []
         },
         {
-          "player": "Casey Mittelstadt",
-          "pos": "LW",
-          "points": -2.2,
+          "player": "Jonathan Aspirot",
+          "pos": "D",
+          "points": -1.9,
           "stats": []
         }
       ]
@@ -17358,11 +17368,11 @@
       "proTeam": "Los Angeles Kings",
       "owner": "Fridge Raiders",
       "injuryStatus": "NORMAL",
-      "total_points": 118.8,
-      "avg_points": 3.21,
-      "avg_7d": 5.73,
-      "avg_15d": 5.89,
-      "avg_30d": 4.5,
+      "total_points": 119.5,
+      "avg_points": 3.23,
+      "avg_7d": 5.97,
+      "avg_15d": 5.97,
+      "avg_30d": 4.55,
       "season_stats": [
         {
           "s": "G",
@@ -17406,13 +17416,13 @@
         },
         {
           "s": "BLK",
-          "v": 10,
-          "p": 5.0
+          "v": 11,
+          "p": 5.5
         },
         {
           "s": "FOW",
-          "v": 62,
-          "p": 12.4
+          "v": 63,
+          "p": 12.6
         },
         {
           "s": "FOL",
@@ -17429,7 +17439,7 @@
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": 0.0,
+          "points": 0.7,
           "stats": [
             {
               "s": "HIT",
@@ -17437,9 +17447,14 @@
               "p": 0.2
             },
             {
-              "s": "FOW",
+              "s": "BLK",
               "v": 1,
-              "p": 0.2
+              "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 2,
+              "p": 0.4
             },
             {
               "s": "FOL",
@@ -17950,11 +17965,11 @@
       "proTeam": "Toronto Maple Leafs",
       "owner": "Fridge Raiders",
       "injuryStatus": "NORMAL",
-      "total_points": 100.5,
-      "avg_points": 2.39,
-      "avg_7d": 4.27,
-      "avg_15d": 2.41,
-      "avg_30d": 1.76,
+      "total_points": 100.7,
+      "avg_points": 2.4,
+      "avg_7d": 4.33,
+      "avg_15d": 2.44,
+      "avg_30d": 1.78,
       "season_stats": [
         {
           "s": "G",
@@ -17983,8 +17998,8 @@
         },
         {
           "s": "SOG",
-          "v": 96,
-          "p": 19.2
+          "v": 97,
+          "p": 19.4
         },
         {
           "s": "HIT",
@@ -18016,8 +18031,13 @@
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": 0.1,
+          "points": 0.3,
           "stats": [
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
             {
               "s": "BLK",
               "v": 1,
@@ -22063,11 +22083,11 @@
       "proTeam": "Los Angeles Kings",
       "owner": "Julmat",
       "injuryStatus": "NORMAL",
-      "total_points": 142.6,
-      "avg_points": 3.75,
-      "avg_7d": 3.5,
-      "avg_15d": 4.78,
-      "avg_30d": 4.71,
+      "total_points": 142.8,
+      "avg_points": 3.76,
+      "avg_7d": 3.57,
+      "avg_15d": 4.8,
+      "avg_30d": 4.72,
       "season_stats": [
         {
           "s": "G",
@@ -22121,13 +22141,13 @@
         },
         {
           "s": "FOW",
-          "v": 132,
-          "p": 26.4
+          "v": 134,
+          "p": 26.8
         },
         {
           "s": "FOL",
-          "v": 181,
-          "p": -36.2
+          "v": 182,
+          "p": -36.4
         },
         {
           "s": "PIM",
@@ -22139,7 +22159,7 @@
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": 0.0,
+          "points": 0.2,
           "stats": [
             {
               "s": "SOG",
@@ -22148,13 +22168,13 @@
             },
             {
               "s": "FOW",
-              "v": 3,
-              "p": 0.6
+              "v": 5,
+              "p": 1.0
             },
             {
               "s": "FOL",
-              "v": 4,
-              "p": -0.8
+              "v": 5,
+              "p": -1.0
             }
           ]
         },
@@ -26974,11 +26994,11 @@
       "proTeam": "Seattle Kraken",
       "owner": "Underdogs",
       "injuryStatus": "NORMAL",
-      "total_points": 97.7,
+      "total_points": 97.5,
       "avg_points": 2.64,
-      "avg_7d": 1.75,
-      "avg_15d": 2.89,
-      "avg_30d": 3.4,
+      "avg_7d": 1.65,
+      "avg_15d": 2.86,
+      "avg_30d": 3.39,
       "season_stats": [
         {
           "s": "G",
@@ -27012,8 +27032,8 @@
         },
         {
           "s": "SOG",
-          "v": 70,
-          "p": 14.0
+          "v": 69,
+          "p": 13.8
         },
         {
           "s": "HIT",
@@ -27035,7 +27055,7 @@
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": -0.4,
+          "points": -0.6,
           "stats": [
             {
               "s": "+/-",
@@ -27044,8 +27064,8 @@
             },
             {
               "s": "SOG",
-              "v": 2,
-              "p": 0.4
+              "v": 1,
+              "p": 0.2
             },
             {
               "s": "HIT",
@@ -28542,11 +28562,11 @@
       "proTeam": "Toronto Maple Leafs",
       "owner": "Moron Losers",
       "injuryStatus": "NORMAL",
-      "total_points": 174.0,
-      "avg_points": 4.14,
-      "avg_7d": 2.47,
-      "avg_15d": 1.74,
-      "avg_30d": 2.42,
+      "total_points": 174.6,
+      "avg_points": 4.16,
+      "avg_7d": 2.67,
+      "avg_15d": 1.81,
+      "avg_30d": 2.46,
       "season_stats": [
         {
           "s": "G",
@@ -28595,13 +28615,13 @@
         },
         {
           "s": "FOW",
-          "v": 367,
-          "p": 73.4
+          "v": 371,
+          "p": 74.2
         },
         {
           "s": "FOL",
-          "v": 300,
-          "p": -60.0
+          "v": 301,
+          "p": -60.2
         },
         {
           "s": "PIM",
@@ -28613,7 +28633,7 @@
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": 2.9,
+          "points": 3.5,
           "stats": [
             {
               "s": "A",
@@ -28632,13 +28652,13 @@
             },
             {
               "s": "FOW",
-              "v": 2,
-              "p": 0.4
+              "v": 6,
+              "p": 1.2
             },
             {
               "s": "FOL",
-              "v": 5,
-              "p": -1.0
+              "v": 6,
+              "p": -1.2
             }
           ]
         },
@@ -31911,13 +31931,13 @@
         },
         {
           "s": "FOW",
-          "v": 289,
-          "p": 57.8
+          "v": 290,
+          "p": 58.0
         },
         {
           "s": "FOL",
-          "v": 271,
-          "p": -54.2
+          "v": 272,
+          "p": -54.4
         },
         {
           "s": "PIM",
@@ -31943,13 +31963,13 @@
             },
             {
               "s": "FOW",
-              "v": 1,
-              "p": 0.2
+              "v": 2,
+              "p": 0.4
             },
             {
               "s": "FOL",
-              "v": 5,
-              "p": -1.0
+              "v": 6,
+              "p": -1.2
             }
           ]
         },
@@ -32085,73 +32105,77 @@
         }
       ]
     },
-    "John Carlson": {
-      "name": "John Carlson",
-      "pos": "D",
-      "proTeam": "Tampa Bay Lightning",
+    "J.T. Miller": {
+      "name": "J.T. Miller",
+      "pos": "C",
+      "proTeam": "New York Rangers",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 112.3,
-      "avg_points": 2.81,
-      "avg_7d": 3.0,
-      "avg_15d": 2.14,
-      "avg_30d": 2.14,
+      "total_points": 123.3,
+      "avg_points": 3.08,
+      "avg_7d": 6.1,
+      "avg_15d": 2.91,
+      "avg_30d": 4.31,
       "season_stats": [],
       "last_games": [
         {
           "day": 92,
           "date": "2026-12-30",
-          "points": 1.1,
+          "points": 2.2,
           "stats": []
         },
         {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 2.4,
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 10.0,
           "stats": []
         },
         {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 5.5,
-          "stats": []
-        },
-        {
-          "day": 83,
-          "date": "2026-12-21",
-          "points": 1.7,
+          "day": 81,
+          "date": "2026-12-19",
+          "points": -0.5,
           "stats": [
             {
               "s": "+/-",
-              "v": -1,
-              "p": -1.0
+              "v": -2,
+              "p": -2.0
             },
             {
               "s": "SOG",
-              "v": 5,
-              "p": 1.0
-            },
-            {
-              "s": "HIT",
               "v": 1,
               "p": 0.2
             },
             {
-              "s": "BLK",
+              "s": "HIT",
               "v": 3,
-              "p": 1.5
+              "p": 0.6
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 6,
+              "p": 1.2
+            },
+            {
+              "s": "FOL",
+              "v": 5,
+              "p": -1.0
             }
           ]
         },
         {
-          "day": 82,
-          "date": "2026-12-20",
-          "points": 4.6,
+          "day": 79,
+          "date": "2026-12-17",
+          "points": 5.2,
           "stats": [
             {
               "s": "A",
-              "v": 2,
-              "p": 4.0
+              "v": 1,
+              "p": 2.0
             },
             {
               "s": "+/-",
@@ -32160,8 +32184,45 @@
             },
             {
               "s": "PPA",
-              "v": 2,
-              "p": 1.0
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 15,
+              "p": 3.0
+            },
+            {
+              "s": "FOL",
+              "v": 3,
+              "p": -0.6
+            }
+          ]
+        },
+        {
+          "day": 78,
+          "date": "2026-12-16",
+          "points": -0.6,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
             },
             {
               "s": "SOG",
@@ -32169,9 +32230,282 @@
               "p": 0.4
             },
             {
+              "s": "FOW",
+              "v": 8,
+              "p": 1.6
+            },
+            {
+              "s": "FOL",
+              "v": 8,
+              "p": -1.6
+            }
+          ]
+        }
+      ]
+    },
+    "Vasily Podkolzin": {
+      "name": "Vasily Podkolzin",
+      "pos": "RW",
+      "proTeam": "Edmonton Oilers",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 144.3,
+      "avg_points": 3.44,
+      "avg_7d": 4.37,
+      "avg_15d": 3.03,
+      "avg_30d": 3.29,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 6.5,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": -1.2,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 7.8,
+          "stats": []
+        },
+        {
+          "day": 83,
+          "date": "2026-12-21",
+          "points": 1.3,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
               "s": "HIT",
               "v": 1,
               "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        },
+        {
+          "day": 82,
+          "date": "2026-12-20",
+          "points": -1.4,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            }
+          ]
+        }
+      ]
+    },
+    "Thomas Chabot": {
+      "name": "Thomas Chabot",
+      "pos": "D",
+      "proTeam": "Ottawa Senators",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 91.5,
+      "avg_points": 2.54,
+      "avg_7d": 3.25,
+      "avg_15d": 1.77,
+      "avg_30d": 1.37,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 5.8,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 0.7,
+          "stats": []
+        },
+        {
+          "day": 66,
+          "date": "2026-12-04",
+          "points": -0.3,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        },
+        {
+          "day": 63,
+          "date": "2026-12-01",
+          "points": -0.8,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "PIM",
+              "v": 4,
+              "p": -2.0
+            }
+          ]
+        },
+        {
+          "day": 61,
+          "date": "2026-11-29",
+          "points": 4.2,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "MacKenzie Weegar": {
+      "name": "MacKenzie Weegar",
+      "pos": "D",
+      "proTeam": "Utah Hockey Club",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 94.9,
+      "avg_points": 2.31,
+      "avg_7d": 1.25,
+      "avg_15d": 1.0,
+      "avg_30d": 2.0,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 2.5,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 0.0,
+          "stats": []
+        },
+        {
+          "day": 21,
+          "date": "2026-10-20",
+          "points": 2.5,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        },
+        {
+          "day": 19,
+          "date": "2026-10-18",
+          "points": 0.4,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "HIT",
+              "v": 6,
+              "p": 1.2
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            }
+          ]
+        },
+        {
+          "day": 17,
+          "date": "2026-10-16",
+          "points": 2.2,
+          "stats": [
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 4,
+              "p": 2.0
             }
           ]
         }
@@ -32270,438 +32604,6 @@
         }
       ]
     },
-    "Jakob Chychrun": {
-      "name": "Jakob Chychrun",
-      "pos": "D",
-      "proTeam": "Washington Capitals",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 64.4,
-      "avg_points": 2.48,
-      "avg_7d": 3.5,
-      "avg_15d": 3.5,
-      "avg_30d": 3.5,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 0.8,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 6.2,
-          "stats": []
-        },
-        {
-          "day": 45,
-          "date": "2026-11-13",
-          "points": 1.4,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 4,
-              "p": 0.8
-            },
-            {
-              "s": "HIT",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
-            }
-          ]
-        },
-        {
-          "day": 43,
-          "date": "2026-11-11",
-          "points": 4.3,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 3,
-              "p": 1.5
-            },
-            {
-              "s": "PIM",
-              "v": 2,
-              "p": -1.0
-            }
-          ]
-        },
-        {
-          "day": 40,
-          "date": "2026-11-08",
-          "points": 3.4,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": 2,
-              "p": 2.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
-            }
-          ]
-        }
-      ]
-    },
-    "Brock Nelson": {
-      "name": "Brock Nelson",
-      "pos": "C",
-      "proTeam": "Colorado Avalanche",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 120.5,
-      "avg_points": 3.17,
-      "avg_7d": 2.75,
-      "avg_15d": 2.72,
-      "avg_30d": 2.46,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 0.0,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 5.5,
-          "stats": []
-        },
-        {
-          "day": 83,
-          "date": "2026-12-21",
-          "points": 3.4,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "FOW",
-              "v": 5,
-              "p": 1.0
-            },
-            {
-              "s": "FOL",
-              "v": 7,
-              "p": -1.4
-            }
-          ]
-        },
-        {
-          "day": 81,
-          "date": "2026-12-19",
-          "points": 3.6,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
-            },
-            {
-              "s": "FOW",
-              "v": 12,
-              "p": 2.4
-            },
-            {
-              "s": "FOL",
-              "v": 12,
-              "p": -2.4
-            }
-          ]
-        },
-        {
-          "day": 79,
-          "date": "2026-12-17",
-          "points": 1.1,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "FOW",
-              "v": 13,
-              "p": 2.6
-            },
-            {
-              "s": "FOL",
-              "v": 12,
-              "p": -2.4
-            }
-          ]
-        }
-      ]
-    },
-    "T.J. Hughes": {
-      "name": "T.J. Hughes",
-      "pos": "RW",
-      "proTeam": "Colorado Avalanche",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 88.9,
-      "avg_points": 2.34,
-      "avg_7d": -0.5,
-      "avg_15d": 2.66,
-      "avg_30d": 2.24,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 2.6,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": -3.6,
-          "stats": []
-        },
-        {
-          "day": 71,
-          "date": "2026-12-09",
-          "points": -1.0,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOW",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOL",
-              "v": 2,
-              "p": -0.4
-            }
-          ]
-        },
-        {
-          "day": 70,
-          "date": "2026-12-08",
-          "points": 1.1,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "FOW",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOL",
-              "v": 3,
-              "p": -0.6
-            }
-          ]
-        }
-      ]
-    },
-    "Charlie McAvoy": {
-      "name": "Charlie McAvoy",
-      "pos": "D",
-      "proTeam": "Boston Bruins",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 74.7,
-      "avg_points": 2.2,
-      "avg_7d": 1.97,
-      "avg_15d": 2.99,
-      "avg_30d": 2.75,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": -1.5,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 4.8,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 2.6,
-          "stats": []
-        },
-        {
-          "day": 80,
-          "date": "2026-12-18",
-          "points": 1.5,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "HIT",
-              "v": 5,
-              "p": 1.0
-            },
-            {
-              "s": "BLK",
-              "v": 5,
-              "p": 2.5
-            }
-          ]
-        },
-        {
-          "day": 45,
-          "date": "2026-11-13",
-          "points": -1.8,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        }
-      ]
-    },
-    "Pierre-Luc Dubois": {
-      "name": "Pierre-Luc Dubois",
-      "pos": "C",
-      "proTeam": "Washington Capitals",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 68.3,
-      "avg_points": 2.13,
-      "avg_7d": 7.3,
-      "avg_15d": 3.1,
-      "avg_30d": 1.64,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 12.2,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 2.5,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 7.2,
-          "stats": []
-        }
-      ]
-    },
     "Jordan Kyrou": {
       "name": "Jordan Kyrou",
       "pos": "RW",
@@ -32720,6 +32622,88 @@
           "date": "2026-12-31",
           "points": -2.6,
           "stats": []
+        }
+      ]
+    },
+    "Casey Mittelstadt": {
+      "name": "Casey Mittelstadt",
+      "pos": "LW",
+      "proTeam": "Boston Bruins",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 76.5,
+      "avg_points": 1.91,
+      "avg_7d": 0.67,
+      "avg_15d": 1.09,
+      "avg_30d": 1.37,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": -2.2,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 1.0,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 3.2,
+          "stats": []
+        },
+        {
+          "day": 64,
+          "date": "2026-12-02",
+          "points": -1.0,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            }
+          ]
+        },
+        {
+          "day": 62,
+          "date": "2026-11-30",
+          "points": -2.2,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOW",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOL",
+              "v": 1,
+              "p": -0.2
+            },
+            {
+              "s": "PIM",
+              "v": 4,
+              "p": -2.0
+            }
+          ]
         }
       ]
     },
@@ -32893,23 +32877,576 @@
         }
       ]
     },
+    "Charlie McAvoy": {
+      "name": "Charlie McAvoy",
+      "pos": "D",
+      "proTeam": "Boston Bruins",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 74.7,
+      "avg_points": 2.2,
+      "avg_7d": 1.97,
+      "avg_15d": 2.99,
+      "avg_30d": 2.75,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": -1.5,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 4.8,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 2.6,
+          "stats": []
+        },
+        {
+          "day": 80,
+          "date": "2026-12-18",
+          "points": 1.5,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "HIT",
+              "v": 5,
+              "p": 1.0
+            },
+            {
+              "s": "BLK",
+              "v": 5,
+              "p": 2.5
+            }
+          ]
+        },
+        {
+          "day": 45,
+          "date": "2026-11-13",
+          "points": -1.8,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    "Lucas Raymond": {
+      "name": "Lucas Raymond",
+      "pos": "LW",
+      "proTeam": "Detroit Red Wings",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 134.0,
+      "avg_points": 3.35,
+      "avg_7d": 3.73,
+      "avg_15d": 4.12,
+      "avg_30d": 3.25,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 2.4,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 9.6,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -0.8,
+          "stats": []
+        },
+        {
+          "day": 81,
+          "date": "2026-12-19",
+          "points": -1.4,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        },
+        {
+          "day": 80,
+          "date": "2026-12-18",
+          "points": 7.8,
+          "stats": [
+            {
+              "s": "G",
+              "v": 1,
+              "p": 3.0
+            },
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "GWG",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    "Erik Karlsson": {
+      "name": "Erik Karlsson",
+      "pos": "D",
+      "proTeam": "Pittsburgh Penguins",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 87.2,
+      "avg_points": 2.24,
+      "avg_7d": -2.4,
+      "avg_15d": 3.68,
+      "avg_30d": 2.25,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 0.0,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -4.8,
+          "stats": []
+        },
+        {
+          "day": 85,
+          "date": "2026-12-23",
+          "points": 3.2,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        },
+        {
+          "day": 44,
+          "date": "2026-11-12",
+          "points": 1.7,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 5,
+              "p": 1.0
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        },
+        {
+          "day": 38,
+          "date": "2026-11-06",
+          "points": -4.0,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -4,
+              "p": -4.0
+            }
+          ]
+        }
+      ]
+    },
+    "Leo Carlsson": {
+      "name": "Leo Carlsson",
+      "pos": "C",
+      "proTeam": "Anaheim Ducks",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 112.7,
+      "avg_points": 3.13,
+      "avg_7d": 4.15,
+      "avg_15d": 3.75,
+      "avg_30d": 3.12,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": -0.9,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 9.2,
+          "stats": []
+        },
+        {
+          "day": 83,
+          "date": "2026-12-21",
+          "points": 2.4,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "SOG",
+              "v": 5,
+              "p": 1.0
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOW",
+              "v": 7,
+              "p": 1.4
+            },
+            {
+              "s": "FOL",
+              "v": 11,
+              "p": -2.2
+            }
+          ]
+        },
+        {
+          "day": 79,
+          "date": "2026-12-17",
+          "points": 3.3,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "FOW",
+              "v": 9,
+              "p": 1.8
+            },
+            {
+              "s": "FOL",
+              "v": 7,
+              "p": -1.4
+            }
+          ]
+        },
+        {
+          "day": 76,
+          "date": "2026-12-14",
+          "points": 12.7,
+          "stats": [
+            {
+              "s": "G",
+              "v": 2,
+              "p": 6.0
+            },
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": 2,
+              "p": 2.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "GWG",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 8,
+              "p": 1.6
+            },
+            {
+              "s": "FOW",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "FOL",
+              "v": 5,
+              "p": -1.0
+            }
+          ]
+        }
+      ]
+    },
+    "Filip Hronek": {
+      "name": "Filip Hronek",
+      "pos": "D",
+      "proTeam": "Vancouver Canucks",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 90.7,
+      "avg_points": 2.16,
+      "avg_7d": 1.17,
+      "avg_15d": 0.48,
+      "avg_30d": 1.16,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 1.7,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 1.4,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 0.4,
+          "stats": []
+        },
+        {
+          "day": 36,
+          "date": "2026-11-04",
+          "points": -0.3,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        },
+        {
+          "day": 33,
+          "date": "2026-11-01",
+          "points": 2.6,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    "Alexander Wennberg": {
+      "name": "Alexander Wennberg",
+      "pos": "C",
+      "proTeam": "San Jose Sharks",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 48.4,
+      "avg_points": 1.56,
+      "avg_7d": 5.0,
+      "avg_15d": 2.63,
+      "avg_30d": 2.66,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 0.5,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 8.8,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 5.7,
+          "stats": []
+        }
+      ]
+    },
+    "Rasmus Sandin": {
+      "name": "Rasmus Sandin",
+      "pos": "D",
+      "proTeam": "Washington Capitals",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 24.1,
+      "avg_points": 2.41,
+      "avg_7d": 3.27,
+      "avg_15d": 2.47,
+      "avg_30d": 2.41,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 0.2,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": -1.0,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 10.6,
+          "stats": []
+        }
+      ]
+    },
     "Kevin Fiala": {
       "name": "Kevin Fiala",
       "pos": "LW",
       "proTeam": "Los Angeles Kings",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 28.5,
-      "avg_points": 1.36,
-      "avg_7d": 2.4,
-      "avg_15d": 1.83,
-      "avg_30d": 1.52,
+      "total_points": 28.7,
+      "avg_points": 1.37,
+      "avg_7d": 2.47,
+      "avg_15d": 1.86,
+      "avg_30d": 1.53,
       "season_stats": [],
       "last_games": [
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": -0.8,
+          "points": -0.6,
           "stats": []
         },
         {
@@ -32950,1255 +33487,6 @@
           "date": "2026-12-27",
           "points": 3.0,
           "stats": []
-        }
-      ]
-    },
-    "Clayton Keller": {
-      "name": "Clayton Keller",
-      "pos": "LW",
-      "proTeam": "Utah Hockey Club",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 104.0,
-      "avg_points": 2.6,
-      "avg_7d": 0.5,
-      "avg_15d": 1.18,
-      "avg_30d": 2.05,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 3.8,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -2.8,
-          "stats": []
-        },
-        {
-          "day": 84,
-          "date": "2026-12-22",
-          "points": -0.4,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "PIM",
-              "v": 2,
-              "p": -1.0
-            }
-          ]
-        },
-        {
-          "day": 75,
-          "date": "2026-12-13",
-          "points": 4.9,
-          "stats": [
-            {
-              "s": "A",
-              "v": 2,
-              "p": 4.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "PIM",
-              "v": 2,
-              "p": -1.0
-            }
-          ]
-        },
-        {
-          "day": 63,
-          "date": "2026-12-01",
-          "points": 1.5,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 5,
-              "p": 1.0
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        }
-      ]
-    },
-    "Colten Ellis": {
-      "name": "Colten Ellis",
-      "pos": "G",
-      "proTeam": "Buffalo Sabres",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 14.6,
-      "avg_points": 0.91,
-      "avg_7d": 1.4,
-      "avg_15d": 2.35,
-      "avg_30d": 1.5,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": -4.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 7.0,
-          "stats": []
-        }
-      ]
-    },
-    "Anton Forsberg": {
-      "name": "Anton Forsberg",
-      "pos": "G",
-      "proTeam": "Los Angeles Kings",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 27.2,
-      "avg_points": 1.51,
-      "avg_7d": 5.4,
-      "avg_15d": 3.57,
-      "avg_30d": 3.48,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": -2.2,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 3.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 15.2,
-          "stats": []
-        }
-      ]
-    },
-    "Alex DeBrincat": {
-      "name": "Alex DeBrincat",
-      "pos": "LW",
-      "proTeam": "Detroit Red Wings",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 126.2,
-      "avg_points": 3.15,
-      "avg_7d": 4.77,
-      "avg_15d": 4.55,
-      "avg_30d": 3.46,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 6.2,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 5.4,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 2.7,
-          "stats": []
-        },
-        {
-          "day": 81,
-          "date": "2026-12-19",
-          "points": -1.0,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            }
-          ]
-        },
-        {
-          "day": 80,
-          "date": "2026-12-18",
-          "points": 5.0,
-          "stats": [
-            {
-              "s": "G",
-              "v": 1,
-              "p": 3.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 5,
-              "p": 1.0
-            }
-          ]
-        }
-      ]
-    },
-    "Arturs Silovs": {
-      "name": "Arturs Silovs",
-      "pos": "G",
-      "proTeam": "Pittsburgh Penguins",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 0.4,
-      "avg_points": 0.02,
-      "avg_7d": -11.6,
-      "avg_15d": -1.8,
-      "avg_30d": -0.43,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -11.6,
-          "stats": []
-        }
-      ]
-    },
-    "Thomas Chabot": {
-      "name": "Thomas Chabot",
-      "pos": "D",
-      "proTeam": "Ottawa Senators",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 91.5,
-      "avg_points": 2.54,
-      "avg_7d": 3.25,
-      "avg_15d": 1.77,
-      "avg_30d": 1.37,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 5.8,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 0.7,
-          "stats": []
-        },
-        {
-          "day": 66,
-          "date": "2026-12-04",
-          "points": -0.3,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        },
-        {
-          "day": 63,
-          "date": "2026-12-01",
-          "points": -0.8,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "PIM",
-              "v": 4,
-              "p": -2.0
-            }
-          ]
-        },
-        {
-          "day": 61,
-          "date": "2026-11-29",
-          "points": 4.2,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
-            }
-          ]
-        }
-      ]
-    },
-    "Drake Batherson": {
-      "name": "Drake Batherson",
-      "pos": "RW",
-      "proTeam": "Ottawa Senators",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 117.2,
-      "avg_points": 2.93,
-      "avg_7d": 2.85,
-      "avg_15d": 4.12,
-      "avg_30d": 2.38,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 1.2,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 4.5,
-          "stats": []
-        },
-        {
-          "day": 56,
-          "date": "2026-11-24",
-          "points": 2.2,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 4,
-              "p": 0.8
-            }
-          ]
-        },
-        {
-          "day": 43,
-          "date": "2026-11-11",
-          "points": -0.4,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            }
-          ]
-        },
-        {
-          "day": 40,
-          "date": "2026-11-08",
-          "points": 0.2,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "FOL",
-              "v": 2,
-              "p": -0.4
-            }
-          ]
-        }
-      ]
-    },
-    "Sidney Crosby": {
-      "name": "Sidney Crosby",
-      "pos": "C",
-      "proTeam": "Pittsburgh Penguins",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 86.5,
-      "avg_points": 2.22,
-      "avg_7d": 1.9,
-      "avg_15d": 2.22,
-      "avg_30d": 2.98,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 5.6,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -1.8,
-          "stats": []
-        },
-        {
-          "day": 12,
-          "date": "2026-10-11",
-          "points": 1.9,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 3,
-              "p": 1.5
-            },
-            {
-              "s": "FOW",
-              "v": 14,
-              "p": 2.8
-            },
-            {
-              "s": "FOL",
-              "v": 9,
-              "p": -1.8
-            }
-          ]
-        },
-        {
-          "day": 11,
-          "date": "2026-10-10",
-          "points": 0.4,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "FOW",
-              "v": 6,
-              "p": 1.2
-            },
-            {
-              "s": "FOL",
-              "v": 7,
-              "p": -1.4
-            }
-          ]
-        },
-        {
-          "day": 9,
-          "date": "2026-10-08",
-          "points": -3.4,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -4,
-              "p": -4.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "FOW",
-              "v": 10,
-              "p": 2.0
-            },
-            {
-              "s": "FOL",
-              "v": 9,
-              "p": -1.8
-            }
-          ]
-        }
-      ]
-    },
-    "Erik Cernak": {
-      "name": "Erik Cernak",
-      "pos": "D",
-      "proTeam": "Tampa Bay Lightning",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 64.8,
-      "avg_points": 2.09,
-      "avg_7d": -1.07,
-      "avg_15d": 0.68,
-      "avg_30d": 1.35,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 0.5,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": -3.6,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -0.1,
-          "stats": []
-        },
-        {
-          "day": 55,
-          "date": "2026-11-23",
-          "points": 1.1,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "PIM",
-              "v": 2,
-              "p": -1.0
-            }
-          ]
-        }
-      ]
-    },
-    "Cole Caufield": {
-      "name": "Cole Caufield",
-      "pos": "LW",
-      "proTeam": "Montréal Canadiens",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 111.5,
-      "avg_points": 2.72,
-      "avg_7d": 5.5,
-      "avg_15d": 4.68,
-      "avg_30d": 2.53,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 8.9,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 4.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 3.4,
-          "stats": []
-        },
-        {
-          "day": 77,
-          "date": "2026-12-15",
-          "points": 3.1,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        },
-        {
-          "day": 75,
-          "date": "2026-12-13",
-          "points": 4.7,
-          "stats": [
-            {
-              "s": "G",
-              "v": 1,
-              "p": 3.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "PPG",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        }
-      ]
-    },
-    "Scott Wedgewood": {
-      "name": "Scott Wedgewood",
-      "pos": "G",
-      "proTeam": "Colorado Avalanche",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 20.0,
-      "avg_points": 1.43,
-      "avg_7d": -0.5,
-      "avg_15d": -0.67,
-      "avg_30d": 2.07,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 2.8,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": -3.8,
-          "stats": []
-        },
-        {
-          "day": 68,
-          "date": "2026-12-06",
-          "points": 1.0,
-          "stats": [
-            {
-              "s": "W",
-              "v": 1,
-              "p": 4.0
-            },
-            {
-              "s": "SV",
-              "v": 15,
-              "p": 3.0
-            },
-            {
-              "s": "GA",
-              "v": 3,
-              "p": -6.0
-            }
-          ]
-        },
-        {
-          "day": 66,
-          "date": "2026-12-04",
-          "points": 15.4,
-          "stats": [
-            {
-              "s": "W",
-              "v": 1,
-              "p": 4.0
-            },
-            {
-              "s": "SO",
-              "v": 1,
-              "p": 5.0
-            },
-            {
-              "s": "SV",
-              "v": 32,
-              "p": 6.4
-            }
-          ]
-        },
-        {
-          "day": 10,
-          "date": "2026-10-09",
-          "points": 3.2,
-          "stats": [
-            {
-              "s": "W",
-              "v": 1,
-              "p": 4.0
-            },
-            {
-              "s": "SV",
-              "v": 26,
-              "p": 5.2
-            },
-            {
-              "s": "GA",
-              "v": 3,
-              "p": -6.0
-            }
-          ]
-        }
-      ]
-    },
-    "Stuart Skinner": {
-      "name": "Stuart Skinner",
-      "pos": "G",
-      "proTeam": "Winnipeg Jets",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 27.2,
-      "avg_points": 0.97,
-      "avg_7d": -1.6,
-      "avg_15d": 2.63,
-      "avg_30d": 0.76,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": -9.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 6.0,
-          "stats": []
-        },
-        {
-          "day": 27,
-          "date": "2026-10-26",
-          "points": -0.2,
-          "stats": [
-            {
-              "s": "SV",
-              "v": 19,
-              "p": 3.8
-            },
-            {
-              "s": "GA",
-              "v": 2,
-              "p": -4.0
-            }
-          ]
-        },
-        {
-          "day": 24,
-          "date": "2026-10-23",
-          "points": 2.0,
-          "stats": [
-            {
-              "s": "OTL",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SV",
-              "v": 35,
-              "p": 7.0
-            },
-            {
-              "s": "GA",
-              "v": 3,
-              "p": -6.0
-            }
-          ]
-        },
-        {
-          "day": 22,
-          "date": "2026-10-21",
-          "points": 1.2,
-          "stats": [
-            {
-              "s": "SV",
-              "v": 26,
-              "p": 5.2
-            },
-            {
-              "s": "GA",
-              "v": 2,
-              "p": -4.0
-            }
-          ]
-        }
-      ]
-    },
-    "Mikhail Sergachev": {
-      "name": "Mikhail Sergachev",
-      "pos": "D",
-      "proTeam": "Utah Hockey Club",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 91.1,
-      "avg_points": 2.76,
-      "avg_7d": 0.05,
-      "avg_15d": 0.36,
-      "avg_30d": 0.36,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 0.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -0.1,
-          "stats": []
-        },
-        {
-          "day": 84,
-          "date": "2026-12-22",
-          "points": -1.9,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "PIM",
-              "v": 5,
-              "p": -2.5
-            }
-          ]
-        },
-        {
-          "day": 82,
-          "date": "2026-12-20",
-          "points": 0.5,
-          "stats": [
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        },
-        {
-          "day": 56,
-          "date": "2026-11-24",
-          "points": -4.9,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "BLK",
-              "v": 3,
-              "p": 1.5
-            },
-            {
-              "s": "PIM",
-              "v": 12,
-              "p": -6.0
-            }
-          ]
-        }
-      ]
-    },
-    "Dylan Larkin": {
-      "name": "Dylan Larkin",
-      "pos": "C",
-      "proTeam": "Montréal Canadiens",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "INJURY_RESERVE",
-      "total_points": 80.9,
-      "avg_points": 3.24,
-      "avg_7d": 4.3,
-      "avg_15d": 5.35,
-      "avg_30d": 4.04,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 4.3,
-          "stats": []
-        },
-        {
-          "day": 85,
-          "date": "2026-12-23",
-          "points": 8.7,
-          "stats": [
-            {
-              "s": "G",
-              "v": 1,
-              "p": 3.0
-            },
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 4,
-              "p": 0.8
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "FOW",
-              "v": 10,
-              "p": 2.0
-            },
-            {
-              "s": "FOL",
-              "v": 4,
-              "p": -0.8
-            }
-          ]
-        },
-        {
-          "day": 82,
-          "date": "2026-12-20",
-          "points": 7.6,
-          "stats": [
-            {
-              "s": "G",
-              "v": 1,
-              "p": 3.0
-            },
-            {
-              "s": "+/-",
-              "v": 2,
-              "p": 2.0
-            },
-            {
-              "s": "GWG",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "FOW",
-              "v": 8,
-              "p": 1.6
-            },
-            {
-              "s": "FOL",
-              "v": 4,
-              "p": -0.8
-            }
-          ]
-        },
-        {
-          "day": 81,
-          "date": "2026-12-19",
-          "points": 0.8,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOW",
-              "v": 8,
-              "p": 1.6
-            },
-            {
-              "s": "FOL",
-              "v": 5,
-              "p": -1.0
-            }
-          ]
-        },
-        {
-          "day": 58,
-          "date": "2026-11-26",
-          "points": -0.8,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "SOG",
-              "v": 4,
-              "p": 0.8
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOW",
-              "v": 8,
-              "p": 1.6
-            },
-            {
-              "s": "FOL",
-              "v": 7,
-              "p": -1.4
-            }
-          ]
-        }
-      ]
-    },
-    "Frank Nazar": {
-      "name": "Frank Nazar",
-      "pos": "C",
-      "proTeam": "Chicago Blackhawks",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 48.6,
-      "avg_points": 1.35,
-      "avg_7d": 6.75,
-      "avg_15d": 4.97,
-      "avg_30d": 1.24,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 3.3,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 10.2,
-          "stats": []
-        }
-      ]
-    },
-    "Kirill Marchenko": {
-      "name": "Kirill Marchenko",
-      "pos": "LW",
-      "proTeam": "Toronto Maple Leafs",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 71.2,
-      "avg_points": 2.37,
-      "avg_7d": 2.67,
-      "avg_15d": 1.2,
-      "avg_30d": 1.3,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 3.7,
-          "stats": []
-        },
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 1.7,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 2.6,
-          "stats": []
-        },
-        {
-          "day": 63,
-          "date": "2026-12-01",
-          "points": 0.6,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 4,
-              "p": 0.8
-            },
-            {
-              "s": "FOL",
-              "v": 1,
-              "p": -0.2
-            }
-          ]
-        },
-        {
-          "day": 61,
-          "date": "2026-11-29",
-          "points": 3.3,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            }
-          ]
         }
       ]
     },
@@ -34295,200 +33583,116 @@
         }
       ]
     },
-    "Mattias Samuelsson": {
-      "name": "Mattias Samuelsson",
-      "pos": "D",
-      "proTeam": "Buffalo Sabres",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "INJURY_RESERVE",
-      "total_points": 74.7,
-      "avg_points": 2.67,
-      "avg_7d": 0.0,
-      "avg_15d": 0.0,
-      "avg_30d": 5.45,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 23,
-          "date": "2026-10-22",
-          "points": -9.0,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "PIM",
-              "v": 17,
-              "p": -8.5
-            }
-          ]
-        },
-        {
-          "day": 12,
-          "date": "2026-10-11",
-          "points": 0.4,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        },
-        {
-          "day": 10,
-          "date": "2026-10-09",
-          "points": -0.8,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        },
-        {
-          "day": 8,
-          "date": "2026-10-07",
-          "points": 1.1,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        },
-        {
-          "day": 5,
-          "date": "2026-10-04",
-          "points": 3.6,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
-            }
-          ]
-        }
-      ]
-    },
-    "Devon Levi": {
-      "name": "Devon Levi",
-      "pos": "G",
-      "proTeam": "Edmonton Oilers",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 88.4,
-      "avg_points": 3.54,
-      "avg_7d": 5.3,
-      "avg_15d": 5.95,
-      "avg_30d": 5.52,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 7.4,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 3.2,
-          "stats": []
-        },
-        {
-          "day": 77,
-          "date": "2026-12-15",
-          "points": -4.8,
-          "stats": [
-            {
-              "s": "SV",
-              "v": 16,
-              "p": 3.2
-            },
-            {
-              "s": "GA",
-              "v": 4,
-              "p": -8.0
-            }
-          ]
-        }
-      ]
-    },
-    "Alexander Wennberg": {
-      "name": "Alexander Wennberg",
+    "Nick Schmaltz": {
+      "name": "Nick Schmaltz",
       "pos": "C",
-      "proTeam": "San Jose Sharks",
+      "proTeam": "Utah Hockey Club",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 48.4,
-      "avg_points": 1.56,
-      "avg_7d": 5.0,
-      "avg_15d": 2.63,
-      "avg_30d": 2.66,
+      "total_points": 75.3,
+      "avg_points": 2.69,
+      "avg_7d": 0.75,
+      "avg_15d": 0.93,
+      "avg_30d": 1.96,
       "season_stats": [],
       "last_games": [
         {
           "day": 92,
           "date": "2026-12-30",
-          "points": 0.5,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 8.8,
+          "points": 4.3,
           "stats": []
         },
         {
           "day": 89,
           "date": "2026-12-27",
-          "points": 5.7,
+          "points": -2.8,
           "stats": []
+        },
+        {
+          "day": 84,
+          "date": "2026-12-22",
+          "points": 0.2,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOW",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOL",
+              "v": 1,
+              "p": -0.2
+            }
+          ]
+        },
+        {
+          "day": 78,
+          "date": "2026-12-16",
+          "points": 4.3,
+          "stats": [
+            {
+              "s": "G",
+              "v": 1,
+              "p": 3.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "FOL",
+              "v": 4,
+              "p": -0.8
+            }
+          ]
+        },
+        {
+          "day": 77,
+          "date": "2026-12-15",
+          "points": 0.6,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 4,
+              "p": 0.8
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            },
+            {
+              "s": "FOW",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "FOL",
+              "v": 3,
+              "p": -0.6
+            }
+          ]
         }
       ]
     },
@@ -34630,630 +33834,40 @@
         }
       ]
     },
-    "MacKenzie Weegar": {
-      "name": "MacKenzie Weegar",
-      "pos": "D",
-      "proTeam": "Utah Hockey Club",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 94.9,
-      "avg_points": 2.31,
-      "avg_7d": 1.25,
-      "avg_15d": 1.0,
-      "avg_30d": 2.0,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 2.5,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 0.0,
-          "stats": []
-        },
-        {
-          "day": 21,
-          "date": "2026-10-20",
-          "points": 2.5,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "HIT",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        },
-        {
-          "day": 19,
-          "date": "2026-10-18",
-          "points": 0.4,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "HIT",
-              "v": 6,
-              "p": 1.2
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
-            }
-          ]
-        },
-        {
-          "day": 17,
-          "date": "2026-10-16",
-          "points": 2.2,
-          "stats": [
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 4,
-              "p": 2.0
-            }
-          ]
-        }
-      ]
-    },
-    "Kiefer Sherwood": {
-      "name": "Kiefer Sherwood",
+    "Alex DeBrincat": {
+      "name": "Alex DeBrincat",
       "pos": "LW",
-      "proTeam": "San Jose Sharks",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 65.3,
-      "avg_points": 1.87,
-      "avg_7d": 1.0,
-      "avg_15d": 3.3,
-      "avg_30d": 2.25,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": -5.2,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 5.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 3.0,
-          "stats": []
-        }
-      ]
-    },
-    "Sergei Murashov": {
-      "name": "Sergei Murashov",
-      "pos": "G",
-      "proTeam": "Pittsburgh Penguins",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 2.4,
-      "avg_points": 0.14,
-      "avg_7d": -7.2,
-      "avg_15d": -2.8,
-      "avg_30d": 0.37,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": -7.2,
-          "stats": []
-        }
-      ]
-    },
-    "Mark Scheifele": {
-      "name": "Mark Scheifele",
-      "pos": "C",
-      "proTeam": "Winnipeg Jets",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 130.3,
-      "avg_points": 3.18,
-      "avg_7d": -0.95,
-      "avg_15d": 0.55,
-      "avg_30d": 1.93,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 0.2,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -2.1,
-          "stats": []
-        },
-        {
-          "day": 85,
-          "date": "2026-12-23",
-          "points": 1.7,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "FOW",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "FOL",
-              "v": 10,
-              "p": -2.0
-            }
-          ]
-        },
-        {
-          "day": 83,
-          "date": "2026-12-21",
-          "points": 0.3,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": -3,
-              "p": -3.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "FOW",
-              "v": 7,
-              "p": 1.4
-            },
-            {
-              "s": "FOL",
-              "v": 6,
-              "p": -1.2
-            }
-          ]
-        },
-        {
-          "day": 82,
-          "date": "2026-12-20",
-          "points": 3.2,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "BLK",
-              "v": 4,
-              "p": 2.0
-            },
-            {
-              "s": "FOW",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "FOL",
-              "v": 4,
-              "p": -0.8
-            }
-          ]
-        }
-      ]
-    },
-    "Erik Karlsson": {
-      "name": "Erik Karlsson",
-      "pos": "D",
-      "proTeam": "Pittsburgh Penguins",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 87.2,
-      "avg_points": 2.24,
-      "avg_7d": -2.4,
-      "avg_15d": 3.68,
-      "avg_30d": 2.25,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 0.0,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -4.8,
-          "stats": []
-        },
-        {
-          "day": 85,
-          "date": "2026-12-23",
-          "points": 3.2,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": 1,
-              "p": 1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        },
-        {
-          "day": 44,
-          "date": "2026-11-12",
-          "points": 1.7,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 5,
-              "p": 1.0
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            }
-          ]
-        },
-        {
-          "day": 38,
-          "date": "2026-11-06",
-          "points": -4.0,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -4,
-              "p": -4.0
-            }
-          ]
-        }
-      ]
-    },
-    "Daniil Tarasov": {
-      "name": "Daniil Tarasov",
-      "pos": "G",
       "proTeam": "Detroit Red Wings",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 10.8,
-      "avg_points": 0.64,
-      "avg_7d": -5.8,
-      "avg_15d": -5.8,
-      "avg_30d": -5.0,
+      "total_points": 126.2,
+      "avg_points": 3.15,
+      "avg_7d": 4.77,
+      "avg_15d": 4.55,
+      "avg_30d": 3.46,
       "season_stats": [],
       "last_games": [
         {
           "day": 92,
           "date": "2026-12-30",
-          "points": -5.8,
-          "stats": []
-        }
-      ]
-    },
-    "Semyon Varlamov": {
-      "name": "Semyon Varlamov",
-      "pos": "G",
-      "proTeam": "New York Islanders",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 12.4,
-      "avg_points": 0.78,
-      "avg_7d": 1.5,
-      "avg_15d": 1.8,
-      "avg_30d": 1.08,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 8.0,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -5.0,
-          "stats": []
-        }
-      ]
-    },
-    "Vasily Podkolzin": {
-      "name": "Vasily Podkolzin",
-      "pos": "RW",
-      "proTeam": "Edmonton Oilers",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 144.3,
-      "avg_points": 3.44,
-      "avg_7d": 4.37,
-      "avg_15d": 3.03,
-      "avg_30d": 3.29,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 6.5,
+          "points": 6.2,
           "stats": []
         },
         {
           "day": 91,
           "date": "2026-12-29",
-          "points": -1.2,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 7.8,
-          "stats": []
-        },
-        {
-          "day": 83,
-          "date": "2026-12-21",
-          "points": 1.3,
-          "stats": [
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        },
-        {
-          "day": 82,
-          "date": "2026-12-20",
-          "points": -1.4,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            }
-          ]
-        }
-      ]
-    },
-    "Ryan O'Reilly": {
-      "name": "Ryan O'Reilly",
-      "pos": "C",
-      "proTeam": "Nashville Predators",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 139.7,
-      "avg_points": 3.49,
-      "avg_7d": 3.43,
-      "avg_15d": 3.73,
-      "avg_30d": 4.07,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
           "points": 5.4,
           "stats": []
         },
         {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 2.7,
-          "stats": []
-        },
-        {
           "day": 89,
           "date": "2026-12-27",
-          "points": 2.2,
+          "points": 2.7,
           "stats": []
         },
         {
           "day": 81,
           "date": "2026-12-19",
-          "points": 1.7,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "FOW",
-              "v": 7,
-              "p": 1.4
-            },
-            {
-              "s": "FOL",
-              "v": 6,
-              "p": -1.2
-            }
-          ]
-        },
-        {
-          "day": 71,
-          "date": "2026-12-09",
-          "points": -3.2,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "SOG",
-              "v": 2,
-              "p": 0.4
-            },
-            {
-              "s": "FOW",
-              "v": 6,
-              "p": 1.2
-            },
-            {
-              "s": "FOL",
-              "v": 9,
-              "p": -1.8
-            },
-            {
-              "s": "PIM",
-              "v": 2,
-              "p": -1.0
-            }
-          ]
-        }
-      ]
-    },
-    "Casey Mittelstadt": {
-      "name": "Casey Mittelstadt",
-      "pos": "LW",
-      "proTeam": "Boston Bruins",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 76.5,
-      "avg_points": 1.91,
-      "avg_7d": 0.67,
-      "avg_15d": 1.09,
-      "avg_30d": 1.37,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": -2.2,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 1.0,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 3.2,
-          "stats": []
-        },
-        {
-          "day": 64,
-          "date": "2026-12-02",
           "points": -1.0,
           "stats": [
             {
@@ -35264,9 +33878,58 @@
           ]
         },
         {
-          "day": 62,
-          "date": "2026-11-30",
-          "points": -2.2,
+          "day": 80,
+          "date": "2026-12-18",
+          "points": 5.0,
+          "stats": [
+            {
+              "s": "G",
+              "v": 1,
+              "p": 3.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 5,
+              "p": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "Jakob Chychrun": {
+      "name": "Jakob Chychrun",
+      "pos": "D",
+      "proTeam": "Washington Capitals",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 64.4,
+      "avg_points": 2.48,
+      "avg_7d": 3.5,
+      "avg_15d": 3.5,
+      "avg_30d": 3.5,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 0.8,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 6.2,
+          "stats": []
+        },
+        {
+          "day": 45,
+          "date": "2026-11-13",
+          "points": 1.4,
           "stats": [
             {
               "s": "+/-",
@@ -35275,30 +33938,189 @@
             },
             {
               "s": "SOG",
+              "v": 4,
+              "p": 0.8
+            },
+            {
+              "s": "HIT",
               "v": 3,
               "p": 0.6
             },
             {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            }
+          ]
+        },
+        {
+          "day": 43,
+          "date": "2026-11-11",
+          "points": 4.3,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
               "s": "HIT",
-              "v": 1,
-              "p": 0.2
+              "v": 2,
+              "p": 0.4
             },
             {
-              "s": "FOW",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOL",
-              "v": 1,
-              "p": -0.2
+              "s": "BLK",
+              "v": 3,
+              "p": 1.5
             },
             {
               "s": "PIM",
-              "v": 4,
-              "p": -2.0
+              "v": 2,
+              "p": -1.0
             }
           ]
+        },
+        {
+          "day": 40,
+          "date": "2026-11-08",
+          "points": 3.4,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": 2,
+              "p": 2.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            }
+          ]
+        }
+      ]
+    },
+    "Joel Hofer": {
+      "name": "Joel Hofer",
+      "pos": "G",
+      "proTeam": "St. Louis Blues",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 96.0,
+      "avg_points": 3.2,
+      "avg_7d": -2.9,
+      "avg_15d": 2.77,
+      "avg_30d": 2.58,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": -2.8,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": -3.0,
+          "stats": []
+        },
+        {
+          "day": 71,
+          "date": "2026-12-09",
+          "points": 8.6,
+          "stats": [
+            {
+              "s": "W",
+              "v": 1,
+              "p": 4.0
+            },
+            {
+              "s": "SV",
+              "v": 43,
+              "p": 8.6
+            },
+            {
+              "s": "GA",
+              "v": 2,
+              "p": -4.0
+            }
+          ]
+        },
+        {
+          "day": 65,
+          "date": "2026-12-03",
+          "points": -1.0,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 25,
+              "p": 5.0
+            },
+            {
+              "s": "GA",
+              "v": 3,
+              "p": -6.0
+            }
+          ]
+        },
+        {
+          "day": 36,
+          "date": "2026-11-04",
+          "points": 1.6,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 28,
+              "p": 5.6
+            },
+            {
+              "s": "GA",
+              "v": 2,
+              "p": -4.0
+            }
+          ]
+        }
+      ]
+    },
+    "Frank Nazar": {
+      "name": "Frank Nazar",
+      "pos": "C",
+      "proTeam": "Chicago Blackhawks",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 48.6,
+      "avg_points": 1.35,
+      "avg_7d": 6.75,
+      "avg_15d": 4.97,
+      "avg_30d": 1.24,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 3.3,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 10.2,
+          "stats": []
         }
       ]
     },
@@ -35308,17 +34130,17 @@
       "proTeam": "Toronto Maple Leafs",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 90.3,
+      "total_points": 90.5,
       "avg_points": 2.15,
-      "avg_7d": 0.4,
-      "avg_15d": 1.89,
-      "avg_30d": 1.51,
+      "avg_7d": 0.47,
+      "avg_15d": 1.91,
+      "avg_30d": 1.53,
       "season_stats": [],
       "last_games": [
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": 2.0,
+          "points": 2.2,
           "stats": []
         },
         {
@@ -35379,6 +34201,551 @@
               "s": "HIT",
               "v": 1,
               "p": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    "Devon Levi": {
+      "name": "Devon Levi",
+      "pos": "G",
+      "proTeam": "Edmonton Oilers",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 88.4,
+      "avg_points": 3.54,
+      "avg_7d": 5.3,
+      "avg_15d": 5.95,
+      "avg_30d": 5.52,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 7.4,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 3.2,
+          "stats": []
+        },
+        {
+          "day": 77,
+          "date": "2026-12-15",
+          "points": -4.8,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 16,
+              "p": 3.2
+            },
+            {
+              "s": "GA",
+              "v": 4,
+              "p": -8.0
+            }
+          ]
+        }
+      ]
+    },
+    "Sergei Murashov": {
+      "name": "Sergei Murashov",
+      "pos": "G",
+      "proTeam": "Pittsburgh Penguins",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 2.4,
+      "avg_points": 0.14,
+      "avg_7d": -7.2,
+      "avg_15d": -2.8,
+      "avg_30d": 0.37,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": -7.2,
+          "stats": []
+        }
+      ]
+    },
+    "Kirill Marchenko": {
+      "name": "Kirill Marchenko",
+      "pos": "LW",
+      "proTeam": "Toronto Maple Leafs",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 71.6,
+      "avg_points": 2.39,
+      "avg_7d": 2.8,
+      "avg_15d": 1.25,
+      "avg_30d": 1.33,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 4.1,
+          "stats": []
+        },
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 1.7,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 2.6,
+          "stats": []
+        },
+        {
+          "day": 63,
+          "date": "2026-12-01",
+          "points": 0.6,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 4,
+              "p": 0.8
+            },
+            {
+              "s": "FOL",
+              "v": 1,
+              "p": -0.2
+            }
+          ]
+        },
+        {
+          "day": 61,
+          "date": "2026-11-29",
+          "points": 3.3,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    "Sidney Crosby": {
+      "name": "Sidney Crosby",
+      "pos": "C",
+      "proTeam": "Pittsburgh Penguins",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 86.5,
+      "avg_points": 2.22,
+      "avg_7d": 1.9,
+      "avg_15d": 2.22,
+      "avg_30d": 2.98,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 5.6,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -1.8,
+          "stats": []
+        },
+        {
+          "day": 12,
+          "date": "2026-10-11",
+          "points": 1.9,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 3,
+              "p": 1.5
+            },
+            {
+              "s": "FOW",
+              "v": 14,
+              "p": 2.8
+            },
+            {
+              "s": "FOL",
+              "v": 9,
+              "p": -1.8
+            }
+          ]
+        },
+        {
+          "day": 11,
+          "date": "2026-10-10",
+          "points": 0.4,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "FOW",
+              "v": 6,
+              "p": 1.2
+            },
+            {
+              "s": "FOL",
+              "v": 7,
+              "p": -1.4
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "date": "2026-10-08",
+          "points": -3.4,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -4,
+              "p": -4.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "FOW",
+              "v": 10,
+              "p": 2.0
+            },
+            {
+              "s": "FOL",
+              "v": 9,
+              "p": -1.8
+            }
+          ]
+        }
+      ]
+    },
+    "Mikhail Sergachev": {
+      "name": "Mikhail Sergachev",
+      "pos": "D",
+      "proTeam": "Utah Hockey Club",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 91.1,
+      "avg_points": 2.76,
+      "avg_7d": 0.05,
+      "avg_15d": 0.36,
+      "avg_30d": 0.36,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 0.2,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -0.1,
+          "stats": []
+        },
+        {
+          "day": 84,
+          "date": "2026-12-22",
+          "points": -1.9,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "PIM",
+              "v": 5,
+              "p": -2.5
+            }
+          ]
+        },
+        {
+          "day": 82,
+          "date": "2026-12-20",
+          "points": 0.5,
+          "stats": [
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        },
+        {
+          "day": 56,
+          "date": "2026-11-24",
+          "points": -4.9,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "BLK",
+              "v": 3,
+              "p": 1.5
+            },
+            {
+              "s": "PIM",
+              "v": 12,
+              "p": -6.0
+            }
+          ]
+        }
+      ]
+    },
+    "Kiefer Sherwood": {
+      "name": "Kiefer Sherwood",
+      "pos": "LW",
+      "proTeam": "San Jose Sharks",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 65.3,
+      "avg_points": 1.87,
+      "avg_7d": 1.0,
+      "avg_15d": 3.3,
+      "avg_30d": 2.25,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": -5.2,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 5.2,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 3.0,
+          "stats": []
+        }
+      ]
+    },
+    "Karel Vejmelka": {
+      "name": "Karel Vejmelka",
+      "pos": "G",
+      "proTeam": "Utah Hockey Club",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 44.6,
+      "avg_points": 1.54,
+      "avg_7d": 1.0,
+      "avg_15d": 2.2,
+      "avg_30d": 3.71,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 3.0,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -1.0,
+          "stats": []
+        },
+        {
+          "day": 24,
+          "date": "2026-10-23",
+          "points": -4.0,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 20,
+              "p": 4.0
+            },
+            {
+              "s": "GA",
+              "v": 4,
+              "p": -8.0
+            }
+          ]
+        },
+        {
+          "day": 19,
+          "date": "2026-10-18",
+          "points": -7.6,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 12,
+              "p": 2.4
+            },
+            {
+              "s": "GA",
+              "v": 5,
+              "p": -10.0
+            }
+          ]
+        },
+        {
+          "day": 17,
+          "date": "2026-10-16",
+          "points": 4.4,
+          "stats": [
+            {
+              "s": "W",
+              "v": 1,
+              "p": 4.0
+            },
+            {
+              "s": "SV",
+              "v": 22,
+              "p": 4.4
+            },
+            {
+              "s": "GA",
+              "v": 2,
+              "p": -4.0
+            }
+          ]
+        }
+      ]
+    },
+    "T.J. Hughes": {
+      "name": "T.J. Hughes",
+      "pos": "RW",
+      "proTeam": "Colorado Avalanche",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 88.9,
+      "avg_points": 2.34,
+      "avg_7d": -0.5,
+      "avg_15d": 2.66,
+      "avg_30d": 2.24,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 2.6,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": -3.6,
+          "stats": []
+        },
+        {
+          "day": 71,
+          "date": "2026-12-09",
+          "points": -1.0,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOW",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOL",
+              "v": 2,
+              "p": -0.4
+            }
+          ]
+        },
+        {
+          "day": 70,
+          "date": "2026-12-08",
+          "points": 1.1,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOL",
+              "v": 3,
+              "p": -0.6
             }
           ]
         }
@@ -35558,29 +34925,112 @@
         }
       ]
     },
-    "Aliaksei Protas": {
-      "name": "Aliaksei Protas",
-      "pos": "LW",
+    "Stuart Skinner": {
+      "name": "Stuart Skinner",
+      "pos": "G",
+      "proTeam": "Winnipeg Jets",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 27.2,
+      "avg_points": 0.97,
+      "avg_7d": -1.6,
+      "avg_15d": 2.63,
+      "avg_30d": 0.76,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": -9.2,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 6.0,
+          "stats": []
+        },
+        {
+          "day": 27,
+          "date": "2026-10-26",
+          "points": -0.2,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 19,
+              "p": 3.8
+            },
+            {
+              "s": "GA",
+              "v": 2,
+              "p": -4.0
+            }
+          ]
+        },
+        {
+          "day": 24,
+          "date": "2026-10-23",
+          "points": 2.0,
+          "stats": [
+            {
+              "s": "OTL",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SV",
+              "v": 35,
+              "p": 7.0
+            },
+            {
+              "s": "GA",
+              "v": 3,
+              "p": -6.0
+            }
+          ]
+        },
+        {
+          "day": 22,
+          "date": "2026-10-21",
+          "points": 1.2,
+          "stats": [
+            {
+              "s": "SV",
+              "v": 26,
+              "p": 5.2
+            },
+            {
+              "s": "GA",
+              "v": 2,
+              "p": -4.0
+            }
+          ]
+        }
+      ]
+    },
+    "Pierre-Luc Dubois": {
+      "name": "Pierre-Luc Dubois",
+      "pos": "C",
       "proTeam": "Washington Capitals",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 91.0,
-      "avg_points": 2.46,
-      "avg_7d": 7.23,
-      "avg_15d": 4.34,
-      "avg_30d": 3.36,
+      "total_points": 68.3,
+      "avg_points": 2.13,
+      "avg_7d": 7.3,
+      "avg_15d": 3.1,
+      "avg_30d": 1.64,
       "season_stats": [],
       "last_games": [
         {
           "day": 93,
           "date": "2026-12-31",
-          "points": 8.5,
+          "points": 12.2,
           "stats": []
         },
         {
           "day": 91,
           "date": "2026-12-29",
-          "points": 6.0,
+          "points": 2.5,
           "stats": []
         },
         {
@@ -35591,51 +35041,150 @@
         }
       ]
     },
-    "Jake Allen": {
-      "name": "Jake Allen",
-      "pos": "G",
-      "proTeam": "New Jersey Devils",
+    "Vladimir Tarasenko": {
+      "name": "Vladimir Tarasenko",
+      "pos": "RW",
+      "proTeam": "New York Rangers",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 6.4,
-      "avg_points": 0.43,
-      "avg_7d": -5.6,
-      "avg_15d": -0.1,
-      "avg_30d": 0.53,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": -5.6,
-          "stats": []
-        }
-      ]
-    },
-    "Lucas Mercuri": {
-      "name": "Lucas Mercuri",
-      "pos": "C",
-      "proTeam": "Tampa Bay Lightning",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 11.9,
-      "avg_points": 0.99,
-      "avg_7d": 7.65,
-      "avg_15d": 3.38,
-      "avg_30d": 0.99,
+      "total_points": 31.7,
+      "avg_points": 2.88,
+      "avg_7d": 6.4,
+      "avg_15d": 3.06,
+      "avg_30d": 2.88,
       "season_stats": [],
       "last_games": [
         {
           "day": 92,
           "date": "2026-12-30",
-          "points": 11.1,
+          "points": 12.8,
           "stats": []
         },
         {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 4.2,
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 0.0,
           "stats": []
+        }
+      ]
+    },
+    "Mattias Samuelsson": {
+      "name": "Mattias Samuelsson",
+      "pos": "D",
+      "proTeam": "Buffalo Sabres",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "INJURY_RESERVE",
+      "total_points": 74.7,
+      "avg_points": 2.67,
+      "avg_7d": 0.0,
+      "avg_15d": 0.0,
+      "avg_30d": 5.45,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 23,
+          "date": "2026-10-22",
+          "points": -9.0,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "PIM",
+              "v": 17,
+              "p": -8.5
+            }
+          ]
+        },
+        {
+          "day": 12,
+          "date": "2026-10-11",
+          "points": 0.4,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "date": "2026-10-09",
+          "points": -0.8,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "date": "2026-10-07",
+          "points": 1.1,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "date": "2026-10-04",
+          "points": 3.6,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            }
+          ]
         }
       ]
     },
@@ -35731,150 +35280,78 @@
         }
       ]
     },
-    "Rasmus Sandin": {
-      "name": "Rasmus Sandin",
-      "pos": "D",
-      "proTeam": "Washington Capitals",
+    "Drake Batherson": {
+      "name": "Drake Batherson",
+      "pos": "RW",
+      "proTeam": "Ottawa Senators",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 24.1,
-      "avg_points": 2.41,
-      "avg_7d": 3.27,
-      "avg_15d": 2.47,
-      "avg_30d": 2.41,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 0.2,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": -1.0,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 10.6,
-          "stats": []
-        }
-      ]
-    },
-    "Joel Hofer": {
-      "name": "Joel Hofer",
-      "pos": "G",
-      "proTeam": "St. Louis Blues",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 96.0,
-      "avg_points": 3.2,
-      "avg_7d": -2.9,
-      "avg_15d": 2.77,
-      "avg_30d": 2.58,
+      "total_points": 117.2,
+      "avg_points": 2.93,
+      "avg_7d": 2.85,
+      "avg_15d": 4.12,
+      "avg_30d": 2.38,
       "season_stats": [],
       "last_games": [
         {
           "day": 92,
           "date": "2026-12-30",
-          "points": -2.8,
+          "points": 1.2,
           "stats": []
         },
         {
           "day": 90,
           "date": "2026-12-28",
-          "points": -3.0,
+          "points": 4.5,
           "stats": []
         },
         {
-          "day": 71,
-          "date": "2026-12-09",
-          "points": 8.6,
+          "day": 56,
+          "date": "2026-11-24",
+          "points": 2.2,
           "stats": [
             {
-              "s": "W",
+              "s": "+/-",
               "v": 1,
-              "p": 4.0
+              "p": 1.0
             },
             {
-              "s": "SV",
-              "v": 43,
-              "p": 8.6
-            },
-            {
-              "s": "GA",
+              "s": "SOG",
               "v": 2,
-              "p": -4.0
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 4,
+              "p": 0.8
             }
           ]
         },
         {
-          "day": 65,
-          "date": "2026-12-03",
-          "points": -1.0,
+          "day": 43,
+          "date": "2026-11-11",
+          "points": -0.4,
           "stats": [
             {
-              "s": "SV",
-              "v": 25,
-              "p": 5.0
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
             },
             {
-              "s": "GA",
-              "v": 3,
-              "p": -6.0
-            }
-          ]
-        },
-        {
-          "day": 36,
-          "date": "2026-11-04",
-          "points": 1.6,
-          "stats": [
-            {
-              "s": "SV",
-              "v": 28,
-              "p": 5.6
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
             },
             {
-              "s": "GA",
+              "s": "HIT",
               "v": 2,
-              "p": -4.0
+              "p": 0.4
             }
           ]
-        }
-      ]
-    },
-    "Nick Schmaltz": {
-      "name": "Nick Schmaltz",
-      "pos": "C",
-      "proTeam": "Utah Hockey Club",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 75.3,
-      "avg_points": 2.69,
-      "avg_7d": 0.75,
-      "avg_15d": 0.93,
-      "avg_30d": 1.96,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 4.3,
-          "stats": []
         },
         {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -2.8,
-          "stats": []
-        },
-        {
-          "day": 84,
-          "date": "2026-12-22",
+          "day": 40,
+          "date": "2026-11-08",
           "points": 0.2,
           "stats": [
             {
@@ -35883,26 +35360,73 @@
               "p": 0.2
             },
             {
-              "s": "FOW",
-              "v": 1,
-              "p": 0.2
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
             },
             {
               "s": "FOL",
-              "v": 1,
-              "p": -0.2
+              "v": 2,
+              "p": -0.4
             }
           ]
+        }
+      ]
+    },
+    "Daniil Tarasov": {
+      "name": "Daniil Tarasov",
+      "pos": "G",
+      "proTeam": "Detroit Red Wings",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 10.8,
+      "avg_points": 0.64,
+      "avg_7d": -5.8,
+      "avg_15d": -5.8,
+      "avg_30d": -5.0,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": -5.8,
+          "stats": []
+        }
+      ]
+    },
+    "Dylan Larkin": {
+      "name": "Dylan Larkin",
+      "pos": "C",
+      "proTeam": "Montréal Canadiens",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "INJURY_RESERVE",
+      "total_points": 80.9,
+      "avg_points": 3.24,
+      "avg_7d": 4.3,
+      "avg_15d": 5.35,
+      "avg_30d": 4.04,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 4.3,
+          "stats": []
         },
         {
-          "day": 78,
-          "date": "2026-12-16",
-          "points": 4.3,
+          "day": 85,
+          "date": "2026-12-23",
+          "points": 8.7,
           "stats": [
             {
               "s": "G",
               "v": 1,
               "p": 3.0
+            },
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
             },
             {
               "s": "+/-",
@@ -35911,13 +35435,23 @@
             },
             {
               "s": "SOG",
-              "v": 3,
-              "p": 0.6
+              "v": 4,
+              "p": 0.8
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
             },
             {
               "s": "BLK",
               "v": 1,
               "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 10,
+              "p": 2.0
             },
             {
               "s": "FOL",
@@ -35927,243 +35461,32 @@
           ]
         },
         {
-          "day": 77,
-          "date": "2026-12-15",
-          "points": 0.6,
+          "day": 82,
+          "date": "2026-12-20",
+          "points": 7.6,
           "stats": [
             {
+              "s": "G",
+              "v": 1,
+              "p": 3.0
+            },
+            {
               "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 4,
-              "p": 0.8
-            },
-            {
-              "s": "BLK",
               "v": 2,
+              "p": 2.0
+            },
+            {
+              "s": "GWG",
+              "v": 1,
               "p": 1.0
             },
             {
-              "s": "FOW",
+              "s": "SOG",
               "v": 2,
               "p": 0.4
             },
             {
-              "s": "FOL",
-              "v": 3,
-              "p": -0.6
-            }
-          ]
-        }
-      ]
-    },
-    "Karel Vejmelka": {
-      "name": "Karel Vejmelka",
-      "pos": "G",
-      "proTeam": "Utah Hockey Club",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 44.6,
-      "avg_points": 1.54,
-      "avg_7d": 1.0,
-      "avg_15d": 2.2,
-      "avg_30d": 3.71,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 3.0,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": -1.0,
-          "stats": []
-        },
-        {
-          "day": 24,
-          "date": "2026-10-23",
-          "points": -4.0,
-          "stats": [
-            {
-              "s": "SV",
-              "v": 20,
-              "p": 4.0
-            },
-            {
-              "s": "GA",
-              "v": 4,
-              "p": -8.0
-            }
-          ]
-        },
-        {
-          "day": 19,
-          "date": "2026-10-18",
-          "points": -7.6,
-          "stats": [
-            {
-              "s": "SV",
-              "v": 12,
-              "p": 2.4
-            },
-            {
-              "s": "GA",
-              "v": 5,
-              "p": -10.0
-            }
-          ]
-        },
-        {
-          "day": 17,
-          "date": "2026-10-16",
-          "points": 4.4,
-          "stats": [
-            {
-              "s": "W",
-              "v": 1,
-              "p": 4.0
-            },
-            {
-              "s": "SV",
-              "v": 22,
-              "p": 4.4
-            },
-            {
-              "s": "GA",
-              "v": 2,
-              "p": -4.0
-            }
-          ]
-        }
-      ]
-    },
-    "J.T. Miller": {
-      "name": "J.T. Miller",
-      "pos": "C",
-      "proTeam": "New York Rangers",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 123.3,
-      "avg_points": 3.08,
-      "avg_7d": 6.1,
-      "avg_15d": 2.91,
-      "avg_30d": 4.31,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 2.2,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 10.0,
-          "stats": []
-        },
-        {
-          "day": 81,
-          "date": "2026-12-19",
-          "points": -0.5,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
               "s": "HIT",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "FOW",
-              "v": 6,
-              "p": 1.2
-            },
-            {
-              "s": "FOL",
-              "v": 5,
-              "p": -1.0
-            }
-          ]
-        },
-        {
-          "day": 79,
-          "date": "2026-12-17",
-          "points": 5.2,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "PPA",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            },
-            {
-              "s": "FOW",
-              "v": 15,
-              "p": 3.0
-            },
-            {
-              "s": "FOL",
-              "v": 3,
-              "p": -0.6
-            }
-          ]
-        },
-        {
-          "day": 78,
-          "date": "2026-12-16",
-          "points": -0.6,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
               "v": 2,
               "p": 0.4
             },
@@ -36174,147 +35497,15 @@
             },
             {
               "s": "FOL",
-              "v": 8,
-              "p": -1.6
-            }
-          ]
-        }
-      ]
-    },
-    "Brandt Clarke": {
-      "name": "Brandt Clarke",
-      "pos": "D",
-      "proTeam": "Los Angeles Kings",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 86.5,
-      "avg_points": 2.28,
-      "avg_7d": 0.6,
-      "avg_15d": 2.08,
-      "avg_30d": 2.39,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": -1.8,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 0.4,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 3.2,
-          "stats": []
-        },
-        {
-          "day": 75,
-          "date": "2026-12-13",
-          "points": 0.6,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 3,
-              "p": 0.6
-            },
-            {
-              "s": "BLK",
-              "v": 2,
-              "p": 1.0
+              "v": 4,
+              "p": -0.8
             }
           ]
         },
         {
-          "day": 74,
-          "date": "2026-12-12",
-          "points": -0.3,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        }
-      ]
-    },
-    "Filip Hronek": {
-      "name": "Filip Hronek",
-      "pos": "D",
-      "proTeam": "Vancouver Canucks",
-      "owner": "Vapaa agentti",
-      "injuryStatus": "ACTIVE",
-      "total_points": 90.7,
-      "avg_points": 2.16,
-      "avg_7d": 1.17,
-      "avg_15d": 0.48,
-      "avg_30d": 1.16,
-      "season_stats": [],
-      "last_games": [
-        {
-          "day": 93,
-          "date": "2026-12-31",
-          "points": 1.7,
-          "stats": []
-        },
-        {
-          "day": 91,
-          "date": "2026-12-29",
-          "points": 1.4,
-          "stats": []
-        },
-        {
-          "day": 89,
-          "date": "2026-12-27",
-          "points": 0.4,
-          "stats": []
-        },
-        {
-          "day": 36,
-          "date": "2026-11-04",
-          "points": -0.3,
-          "stats": [
-            {
-              "s": "+/-",
-              "v": -1,
-              "p": -1.0
-            },
-            {
-              "s": "SOG",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
-            }
-          ]
-        },
-        {
-          "day": 33,
-          "date": "2026-11-01",
-          "points": 2.6,
+          "day": 81,
+          "date": "2026-12-19",
+          "points": 0.8,
           "stats": [
             {
               "s": "A",
@@ -36323,13 +35514,137 @@
             },
             {
               "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOW",
+              "v": 8,
+              "p": 1.6
+            },
+            {
+              "s": "FOL",
+              "v": 5,
+              "p": -1.0
+            }
+          ]
+        },
+        {
+          "day": 58,
+          "date": "2026-11-26",
+          "points": -0.8,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "SOG",
+              "v": 4,
+              "p": 0.8
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "FOW",
+              "v": 8,
+              "p": 1.6
+            },
+            {
+              "s": "FOL",
+              "v": 7,
+              "p": -1.4
+            }
+          ]
+        }
+      ]
+    },
+    "John Carlson": {
+      "name": "John Carlson",
+      "pos": "D",
+      "proTeam": "Tampa Bay Lightning",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 112.3,
+      "avg_points": 2.81,
+      "avg_7d": 3.0,
+      "avg_15d": 2.14,
+      "avg_30d": 2.14,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 1.1,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 2.4,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 5.5,
+          "stats": []
+        },
+        {
+          "day": 83,
+          "date": "2026-12-21",
+          "points": 1.7,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 5,
+              "p": 1.0
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 3,
+              "p": 1.5
+            }
+          ]
+        },
+        {
+          "day": 82,
+          "date": "2026-12-20",
+          "points": 4.6,
+          "stats": [
+            {
+              "s": "A",
+              "v": 2,
+              "p": 4.0
+            },
+            {
+              "s": "+/-",
               "v": -1,
               "p": -1.0
             },
             {
               "s": "PPA",
-              "v": 1,
-              "p": 0.5
+              "v": 2,
+              "p": 1.0
             },
             {
               "s": "SOG",
@@ -36340,39 +35655,28 @@
               "s": "HIT",
               "v": 1,
               "p": 0.2
-            },
-            {
-              "s": "BLK",
-              "v": 1,
-              "p": 0.5
             }
           ]
         }
       ]
     },
-    "Vladimir Tarasenko": {
-      "name": "Vladimir Tarasenko",
-      "pos": "RW",
-      "proTeam": "New York Rangers",
+    "Arturs Silovs": {
+      "name": "Arturs Silovs",
+      "pos": "G",
+      "proTeam": "Pittsburgh Penguins",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 31.7,
-      "avg_points": 2.88,
-      "avg_7d": 6.4,
-      "avg_15d": 3.06,
-      "avg_30d": 2.88,
+      "total_points": 0.4,
+      "avg_points": 0.02,
+      "avg_7d": -11.6,
+      "avg_15d": -1.8,
+      "avg_30d": -0.43,
       "season_stats": [],
       "last_games": [
         {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 12.8,
-          "stats": []
-        },
-        {
-          "day": 90,
-          "date": "2026-12-28",
-          "points": 0.0,
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -11.6,
           "stats": []
         }
       ]
@@ -36520,47 +35824,69 @@
         }
       ]
     },
-    "Lucas Raymond": {
-      "name": "Lucas Raymond",
+    "Aliaksei Protas": {
+      "name": "Aliaksei Protas",
       "pos": "LW",
-      "proTeam": "Detroit Red Wings",
+      "proTeam": "Washington Capitals",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 134.0,
-      "avg_points": 3.35,
-      "avg_7d": 3.73,
-      "avg_15d": 4.12,
-      "avg_30d": 3.25,
+      "total_points": 91.0,
+      "avg_points": 2.46,
+      "avg_7d": 7.23,
+      "avg_15d": 4.34,
+      "avg_30d": 3.36,
       "season_stats": [],
       "last_games": [
         {
-          "day": 92,
-          "date": "2026-12-30",
-          "points": 2.4,
+          "day": 93,
+          "date": "2026-12-31",
+          "points": 8.5,
           "stats": []
         },
         {
           "day": 91,
           "date": "2026-12-29",
-          "points": 9.6,
+          "points": 6.0,
           "stats": []
         },
         {
           "day": 89,
           "date": "2026-12-27",
-          "points": -0.8,
+          "points": 7.2,
+          "stats": []
+        }
+      ]
+    },
+    "Clayton Keller": {
+      "name": "Clayton Keller",
+      "pos": "LW",
+      "proTeam": "Utah Hockey Club",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 104.0,
+      "avg_points": 2.6,
+      "avg_7d": 0.5,
+      "avg_15d": 1.18,
+      "avg_30d": 2.05,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 3.8,
           "stats": []
         },
         {
-          "day": 81,
-          "date": "2026-12-19",
-          "points": -1.4,
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -2.8,
+          "stats": []
+        },
+        {
+          "day": 84,
+          "date": "2026-12-22",
+          "points": -0.4,
           "stats": [
-            {
-              "s": "+/-",
-              "v": -2,
-              "p": -2.0
-            },
             {
               "s": "SOG",
               "v": 2,
@@ -36570,23 +35896,23 @@
               "s": "HIT",
               "v": 1,
               "p": 0.2
+            },
+            {
+              "s": "PIM",
+              "v": 2,
+              "p": -1.0
             }
           ]
         },
         {
-          "day": 80,
-          "date": "2026-12-18",
-          "points": 7.8,
+          "day": 75,
+          "date": "2026-12-13",
+          "points": 4.9,
           "stats": [
             {
-              "s": "G",
-              "v": 1,
-              "p": 3.0
-            },
-            {
               "s": "A",
-              "v": 1,
-              "p": 2.0
+              "v": 2,
+              "p": 4.0
             },
             {
               "s": "+/-",
@@ -36594,9 +35920,9 @@
               "p": 1.0
             },
             {
-              "s": "GWG",
+              "s": "PPA",
               "v": 1,
-              "p": 1.0
+              "p": 0.5
             },
             {
               "s": "SOG",
@@ -36604,9 +35930,26 @@
               "p": 0.4
             },
             {
-              "s": "HIT",
+              "s": "PIM",
               "v": 2,
-              "p": 0.4
+              "p": -1.0
+            }
+          ]
+        },
+        {
+          "day": 63,
+          "date": "2026-12-01",
+          "points": 1.5,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 5,
+              "p": 1.0
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
             }
           ]
         }
@@ -36705,67 +36048,41 @@
         }
       ]
     },
-    "Leo Carlsson": {
-      "name": "Leo Carlsson",
-      "pos": "C",
-      "proTeam": "Anaheim Ducks",
+    "Cole Caufield": {
+      "name": "Cole Caufield",
+      "pos": "LW",
+      "proTeam": "Montréal Canadiens",
       "owner": "Vapaa agentti",
       "injuryStatus": "ACTIVE",
-      "total_points": 112.7,
-      "avg_points": 3.13,
-      "avg_7d": 4.15,
-      "avg_15d": 3.75,
-      "avg_30d": 3.12,
+      "total_points": 111.5,
+      "avg_points": 2.72,
+      "avg_7d": 5.5,
+      "avg_15d": 4.68,
+      "avg_30d": 2.53,
       "season_stats": [],
       "last_games": [
         {
           "day": 92,
           "date": "2026-12-30",
-          "points": -0.9,
+          "points": 8.9,
           "stats": []
         },
         {
           "day": 90,
           "date": "2026-12-28",
-          "points": 9.2,
+          "points": 4.2,
           "stats": []
         },
         {
-          "day": 83,
-          "date": "2026-12-21",
-          "points": 2.4,
-          "stats": [
-            {
-              "s": "A",
-              "v": 1,
-              "p": 2.0
-            },
-            {
-              "s": "SOG",
-              "v": 5,
-              "p": 1.0
-            },
-            {
-              "s": "HIT",
-              "v": 1,
-              "p": 0.2
-            },
-            {
-              "s": "FOW",
-              "v": 7,
-              "p": 1.4
-            },
-            {
-              "s": "FOL",
-              "v": 11,
-              "p": -2.2
-            }
-          ]
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 3.4,
+          "stats": []
         },
         {
-          "day": 79,
-          "date": "2026-12-17",
-          "points": 3.3,
+          "day": 77,
+          "date": "2026-12-15",
+          "points": 3.1,
           "stats": [
             {
               "s": "A",
@@ -36783,9 +36100,95 @@
               "p": 0.4
             },
             {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        },
+        {
+          "day": 75,
+          "date": "2026-12-13",
+          "points": 4.7,
+          "stats": [
+            {
+              "s": "G",
+              "v": 1,
+              "p": 3.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "PPG",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            }
+          ]
+        }
+      ]
+    },
+    "Brock Nelson": {
+      "name": "Brock Nelson",
+      "pos": "C",
+      "proTeam": "Colorado Avalanche",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 120.5,
+      "avg_points": 3.17,
+      "avg_7d": 2.75,
+      "avg_15d": 2.72,
+      "avg_30d": 2.46,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 0.0,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 5.5,
+          "stats": []
+        },
+        {
+          "day": 83,
+          "date": "2026-12-21",
+          "points": 3.4,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            },
+            {
               "s": "FOW",
-              "v": 9,
-              "p": 1.8
+              "v": 5,
+              "p": 1.0
             },
             {
               "s": "FOL",
@@ -36795,23 +36198,299 @@
           ]
         },
         {
-          "day": 76,
-          "date": "2026-12-14",
-          "points": 12.7,
+          "day": 81,
+          "date": "2026-12-19",
+          "points": 3.6,
           "stats": [
-            {
-              "s": "G",
-              "v": 2,
-              "p": 6.0
-            },
             {
               "s": "A",
               "v": 1,
               "p": 2.0
             },
             {
-              "s": "+/-",
+              "s": "SOG",
               "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "HIT",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            },
+            {
+              "s": "FOW",
+              "v": 12,
+              "p": 2.4
+            },
+            {
+              "s": "FOL",
+              "v": 12,
+              "p": -2.4
+            }
+          ]
+        },
+        {
+          "day": 79,
+          "date": "2026-12-17",
+          "points": 1.1,
+          "stats": [
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 13,
+              "p": 2.6
+            },
+            {
+              "s": "FOL",
+              "v": 12,
+              "p": -2.4
+            }
+          ]
+        }
+      ]
+    },
+    "Colten Ellis": {
+      "name": "Colten Ellis",
+      "pos": "G",
+      "proTeam": "Buffalo Sabres",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 14.6,
+      "avg_points": 0.91,
+      "avg_7d": 1.4,
+      "avg_15d": 2.35,
+      "avg_30d": 1.5,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": -4.2,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 7.0,
+          "stats": []
+        }
+      ]
+    },
+    "Semyon Varlamov": {
+      "name": "Semyon Varlamov",
+      "pos": "G",
+      "proTeam": "New York Islanders",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 12.4,
+      "avg_points": 0.78,
+      "avg_7d": 1.5,
+      "avg_15d": 1.8,
+      "avg_30d": 1.08,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 8.0,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -5.0,
+          "stats": []
+        }
+      ]
+    },
+    "Jake Allen": {
+      "name": "Jake Allen",
+      "pos": "G",
+      "proTeam": "New Jersey Devils",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 6.4,
+      "avg_points": 0.43,
+      "avg_7d": -5.6,
+      "avg_15d": -0.1,
+      "avg_30d": 0.53,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": -5.6,
+          "stats": []
+        }
+      ]
+    },
+    "Scott Wedgewood": {
+      "name": "Scott Wedgewood",
+      "pos": "G",
+      "proTeam": "Colorado Avalanche",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 20.0,
+      "avg_points": 1.43,
+      "avg_7d": -0.5,
+      "avg_15d": -0.67,
+      "avg_30d": 2.07,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 2.8,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": -3.8,
+          "stats": []
+        },
+        {
+          "day": 68,
+          "date": "2026-12-06",
+          "points": 1.0,
+          "stats": [
+            {
+              "s": "W",
+              "v": 1,
+              "p": 4.0
+            },
+            {
+              "s": "SV",
+              "v": 15,
+              "p": 3.0
+            },
+            {
+              "s": "GA",
+              "v": 3,
+              "p": -6.0
+            }
+          ]
+        },
+        {
+          "day": 66,
+          "date": "2026-12-04",
+          "points": 15.4,
+          "stats": [
+            {
+              "s": "W",
+              "v": 1,
+              "p": 4.0
+            },
+            {
+              "s": "SO",
+              "v": 1,
+              "p": 5.0
+            },
+            {
+              "s": "SV",
+              "v": 32,
+              "p": 6.4
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "date": "2026-10-09",
+          "points": 3.2,
+          "stats": [
+            {
+              "s": "W",
+              "v": 1,
+              "p": 4.0
+            },
+            {
+              "s": "SV",
+              "v": 26,
+              "p": 5.2
+            },
+            {
+              "s": "GA",
+              "v": 3,
+              "p": -6.0
+            }
+          ]
+        }
+      ]
+    },
+    "Lucas Mercuri": {
+      "name": "Lucas Mercuri",
+      "pos": "C",
+      "proTeam": "Tampa Bay Lightning",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 11.9,
+      "avg_points": 0.99,
+      "avg_7d": 7.65,
+      "avg_15d": 3.38,
+      "avg_30d": 0.99,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 11.1,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 4.2,
+          "stats": []
+        }
+      ]
+    },
+    "Mark Scheifele": {
+      "name": "Mark Scheifele",
+      "pos": "C",
+      "proTeam": "Winnipeg Jets",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 130.3,
+      "avg_points": 3.18,
+      "avg_7d": -0.95,
+      "avg_15d": 0.55,
+      "avg_30d": 1.93,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 0.2,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -2.1,
+          "stats": []
+        },
+        {
+          "day": 85,
+          "date": "2026-12-23",
+          "points": 1.7,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
               "p": 2.0
             },
             {
@@ -36820,14 +36499,9 @@
               "p": 0.5
             },
             {
-              "s": "GWG",
-              "v": 1,
-              "p": 1.0
-            },
-            {
               "s": "SOG",
-              "v": 8,
-              "p": 1.6
+              "v": 3,
+              "p": 0.6
             },
             {
               "s": "FOW",
@@ -36836,7 +36510,386 @@
             },
             {
               "s": "FOL",
-              "v": 5,
+              "v": 10,
+              "p": -2.0
+            }
+          ]
+        },
+        {
+          "day": 83,
+          "date": "2026-12-21",
+          "points": 0.3,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": -3,
+              "p": -3.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "FOW",
+              "v": 7,
+              "p": 1.4
+            },
+            {
+              "s": "FOL",
+              "v": 6,
+              "p": -1.2
+            }
+          ]
+        },
+        {
+          "day": 82,
+          "date": "2026-12-20",
+          "points": 3.2,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": 1,
+              "p": 1.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 4,
+              "p": 2.0
+            },
+            {
+              "s": "FOW",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "FOL",
+              "v": 4,
+              "p": -0.8
+            }
+          ]
+        }
+      ]
+    },
+    "Brandt Clarke": {
+      "name": "Brandt Clarke",
+      "pos": "D",
+      "proTeam": "Los Angeles Kings",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 86.5,
+      "avg_points": 2.28,
+      "avg_7d": 0.6,
+      "avg_15d": 2.08,
+      "avg_30d": 2.39,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": -1.8,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 0.4,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 3.2,
+          "stats": []
+        },
+        {
+          "day": 75,
+          "date": "2026-12-13",
+          "points": 0.6,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 3,
+              "p": 0.6
+            },
+            {
+              "s": "BLK",
+              "v": 2,
+              "p": 1.0
+            }
+          ]
+        },
+        {
+          "day": 74,
+          "date": "2026-12-12",
+          "points": -0.3,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    "Anton Forsberg": {
+      "name": "Anton Forsberg",
+      "pos": "G",
+      "proTeam": "Los Angeles Kings",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 29.0,
+      "avg_points": 1.61,
+      "avg_7d": 6.0,
+      "avg_15d": 3.87,
+      "avg_30d": 3.7,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": -0.4,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 3.2,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 15.2,
+          "stats": []
+        }
+      ]
+    },
+    "Erik Cernak": {
+      "name": "Erik Cernak",
+      "pos": "D",
+      "proTeam": "Tampa Bay Lightning",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 64.8,
+      "avg_points": 2.09,
+      "avg_7d": -1.07,
+      "avg_15d": 0.68,
+      "avg_30d": 1.35,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 0.5,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": -3.6,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": -0.1,
+          "stats": []
+        },
+        {
+          "day": 55,
+          "date": "2026-11-23",
+          "points": 1.1,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "SOG",
+              "v": 1,
+              "p": 0.2
+            },
+            {
+              "s": "HIT",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "BLK",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "PIM",
+              "v": 2,
+              "p": -1.0
+            }
+          ]
+        }
+      ]
+    },
+    "Jonathan Aspirot": {
+      "name": "Jonathan Aspirot",
+      "pos": "D",
+      "proTeam": "Boston Bruins",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 27.0,
+      "avg_points": 1.59,
+      "avg_7d": 2.57,
+      "avg_15d": 1.93,
+      "avg_30d": 2.12,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 93,
+          "date": "2026-12-31",
+          "points": -1.9,
+          "stats": []
+        },
+        {
+          "day": 90,
+          "date": "2026-12-28",
+          "points": 0.6,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 9.0,
+          "stats": []
+        }
+      ]
+    },
+    "Ryan O'Reilly": {
+      "name": "Ryan O'Reilly",
+      "pos": "C",
+      "proTeam": "Nashville Predators",
+      "owner": "Vapaa agentti",
+      "injuryStatus": "ACTIVE",
+      "total_points": 139.7,
+      "avg_points": 3.49,
+      "avg_7d": 3.43,
+      "avg_15d": 3.73,
+      "avg_30d": 4.07,
+      "season_stats": [],
+      "last_games": [
+        {
+          "day": 92,
+          "date": "2026-12-30",
+          "points": 5.4,
+          "stats": []
+        },
+        {
+          "day": 91,
+          "date": "2026-12-29",
+          "points": 2.7,
+          "stats": []
+        },
+        {
+          "day": 89,
+          "date": "2026-12-27",
+          "points": 2.2,
+          "stats": []
+        },
+        {
+          "day": 81,
+          "date": "2026-12-19",
+          "points": 1.7,
+          "stats": [
+            {
+              "s": "A",
+              "v": 1,
+              "p": 2.0
+            },
+            {
+              "s": "+/-",
+              "v": -1,
+              "p": -1.0
+            },
+            {
+              "s": "PPA",
+              "v": 1,
+              "p": 0.5
+            },
+            {
+              "s": "FOW",
+              "v": 7,
+              "p": 1.4
+            },
+            {
+              "s": "FOL",
+              "v": 6,
+              "p": -1.2
+            }
+          ]
+        },
+        {
+          "day": 71,
+          "date": "2026-12-09",
+          "points": -3.2,
+          "stats": [
+            {
+              "s": "+/-",
+              "v": -2,
+              "p": -2.0
+            },
+            {
+              "s": "SOG",
+              "v": 2,
+              "p": 0.4
+            },
+            {
+              "s": "FOW",
+              "v": 6,
+              "p": 1.2
+            },
+            {
+              "s": "FOL",
+              "v": 9,
+              "p": -1.8
+            },
+            {
+              "s": "PIM",
+              "v": 2,
               "p": -1.0
             }
           ]
